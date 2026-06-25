@@ -6,6 +6,7 @@
     "dev:h5": "uni",
     "dev:mp-weixin": "uni -p mp-weixin",
     "build:h5": "uni build",
+    "build:h5:pages": "GITHUB_PAGES=true uni build",
     "build:mp-weixin": "uni build -p mp-weixin",
     "type-check": "vue-tsc --noEmit",
     "generate:worksheets": "node scripts/generate-worksheets.mjs"

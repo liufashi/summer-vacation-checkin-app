@@ -29,6 +29,22 @@ npm run dev:h5
 
 浏览器打开控制台提示的本地地址，iPad 可用同一局域网访问。
 
+## 线上访问（GitHub Pages）
+
+推送 `main` 分支后会自动部署 H5。访问地址：
+
+**https://liufashi.github.io/summer-vacation-checkin-app/**
+
+手机浏览器打开后，可「添加到主屏幕」当 App 使用。
+
+本地打包 Pages 版本：
+
+```bash
+npm run build:h5:pages
+```
+
+产物目录：`dist/build/h5/`
+
 ## 目录
 
 ```
