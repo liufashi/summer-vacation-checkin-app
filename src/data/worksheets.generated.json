@@ -1,0 +1,8676 @@
+{
+  "1": {
+    "id": 1,
+    "title": "五升六暑假衔接每日一练（1）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 1 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（1）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p1-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p1-class",
+            "label": "班级"
+          },
+          {
+            "id": "p1-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p1-c1",
+            "left": "5/9",
+            "operator": "+",
+            "right": "2/9"
+          },
+          {
+            "id": "p1-c2",
+            "left": "9/16",
+            "operator": "-",
+            "right": "3/16"
+          },
+          {
+            "id": "p1-c3",
+            "left": "1/4",
+            "operator": "+",
+            "right": "1/5"
+          },
+          {
+            "id": "p1-c4",
+            "left": "7/15",
+            "operator": "+",
+            "right": "5/8 + 8/15"
+          },
+          {
+            "id": "p1-c5",
+            "left": "1",
+            "operator": "-",
+            "right": "5/6"
+          },
+          {
+            "id": "p1-c6",
+            "left": "1/2",
+            "operator": "-",
+            "right": "1/4"
+          },
+          {
+            "id": "p1-c7",
+            "left": "1/3",
+            "operator": "+",
+            "right": "5/12"
+          },
+          {
+            "id": "p1-c8",
+            "left": "7/12",
+            "operator": "+",
+            "right": "1/5 - 7/12"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p1-e1",
+            "display": "5/11 + 8/14 + 6/11",
+            "parts": [
+              "5/11",
+              "+",
+              "8/14",
+              "+",
+              "6/11"
+            ]
+          },
+          {
+            "id": "p1-e2",
+            "display": "1 - 13/20 + 2/5",
+            "parts": [
+              "1",
+              "-",
+              "13/20",
+              "+",
+              "2/5"
+            ]
+          },
+          {
+            "id": "p1-e3",
+            "display": "3/4 -（ 5/6 - 1/4 ）",
+            "parts": [
+              "3/4",
+              "-（",
+              "5/6",
+              "-",
+              "1/4",
+              "）"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p1-x1",
+            "display": "x - 5/7＝2/3 8/9 -x 5/6"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "画出三角形ABC绕点B顺时针旋转90°后的图形。"
+      },
+      {
+        "type": "task-work",
+        "title": "画出三角形ABC绕点B顺时针旋转90°后的图形。",
+        "workAreaId": "p1-draw",
+        "images": [
+          "/static/worksheets/embeds/p1-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p1-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "一个长方体的抽纸盒（如下图所示），在它的上面有一个长方形小洞，这个抽纸盒的表面积是多少平方厘米？",
+        "workAreaId": "p1-w1",
+        "image": "/static/worksheets/embeds/p1-img2.jpeg"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "tag": "思维题",
+        "text": "有甲、乙两袋糖，甲袋糖有5/8 kg，如果从甲袋中拿出1/8 kg糖放入乙袋，两袋糖就一样重。乙袋糖原有多少千克？两袋糖共有多少千克？",
+        "workAreaId": "p1-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p1-name",
+      "p1-class",
+      "p1-studentNo",
+      "p1-c1",
+      "p1-c2",
+      "p1-c3",
+      "p1-c4",
+      "p1-c5",
+      "p1-c6",
+      "p1-c7",
+      "p1-c8",
+      "p1-e1",
+      "p1-e2",
+      "p1-e3",
+      "p1-x1",
+      "p1-draw",
+      "p1-w1",
+      "p1-w2"
+    ]
+  },
+  "2": {
+    "id": 2,
+    "title": "五升六暑假衔接每日一练（2）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 2 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（2）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p2-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p2-class",
+            "label": "班级"
+          },
+          {
+            "id": "p2-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p2-c1",
+            "left": "5/4",
+            "operator": "+",
+            "right": "3/4"
+          },
+          {
+            "id": "p2-c2",
+            "left": "1",
+            "operator": "-",
+            "right": "1/7"
+          },
+          {
+            "id": "p2-c3",
+            "left": "1/7",
+            "operator": "-",
+            "right": "1/8"
+          },
+          {
+            "id": "p2-c4",
+            "left": "0.3",
+            "operator": "-",
+            "right": "1/4"
+          },
+          {
+            "id": "p2-c5",
+            "left": "7/10",
+            "operator": "-",
+            "right": "3/5"
+          },
+          {
+            "id": "p2-c6",
+            "left": "4",
+            "operator": "+",
+            "right": "3/4"
+          },
+          {
+            "id": "p2-c7",
+            "left": "1/8",
+            "operator": "+",
+            "right": "1/9"
+          },
+          {
+            "id": "p2-c8",
+            "left": "0.2",
+            "operator": "+",
+            "right": "3/5"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p2-e1",
+            "display": "4/5 - 7/12 + 9/10",
+            "parts": [
+              "4/5",
+              "-",
+              "7/12",
+              "+",
+              "9/10"
+            ]
+          },
+          {
+            "id": "p2-e2",
+            "display": "5/12 +（ 8/9 - 5/12 ）",
+            "parts": [
+              "5/12",
+              "+（",
+              "8/9",
+              "-",
+              "5/12",
+              "）"
+            ]
+          },
+          {
+            "id": "p2-e3",
+            "display": "11/16 - 3/10 + 5/16 - 1/10",
+            "parts": [
+              "11/16",
+              "-",
+              "3/10",
+              "+",
+              "5/16",
+              "-",
+              "1/10"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p2-x1",
+            "display": "x + 5/6＝7/8"
+          },
+          {
+            "id": "p2-x2",
+            "display": "x - 5/12＝3/8"
+          },
+          {
+            "id": "p2-x3",
+            "display": "3.5x - 1/2 x＝1"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "计算下面图形的表面积和体积。"
+      },
+      {
+        "type": "task-work",
+        "title": "计算下面图形的表面积和体积。",
+        "workAreaId": "p2-geo",
+        "images": [
+          "/static/worksheets/embeds/p2-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p2-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "五（1）班同学采集树种，第一组采集了8/9 kg，比第二组多采集了1/5 kg，第二组比第三组少采集了1/9 kg，第三组采集了多少千克树种？",
+        "workAreaId": "p2-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "tag": "思维题",
+        "text": "李蒙喝一瓶果汁，分四次喝。第一次喝了这瓶果汁的1/6，然后加满水;第二次喝了一瓶的1/3，然后再加满水;第三次喝了半瓶，又加满水;第四次一饮而尽，李蒙喝的果汁多还是水多？为什么？",
+        "workAreaId": "p2-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p2-name",
+      "p2-class",
+      "p2-studentNo",
+      "p2-c1",
+      "p2-c2",
+      "p2-c3",
+      "p2-c4",
+      "p2-c5",
+      "p2-c6",
+      "p2-c7",
+      "p2-c8",
+      "p2-e1",
+      "p2-e2",
+      "p2-e3",
+      "p2-x1",
+      "p2-x2",
+      "p2-x3",
+      "p2-geo",
+      "p2-w1",
+      "p2-w2"
+    ]
+  },
+  "3": {
+    "id": 3,
+    "title": "五升六暑假衔接每日一练（3）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 3 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（3）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p3-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p3-class",
+            "label": "班级"
+          },
+          {
+            "id": "p3-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p3-c1",
+            "left": "3/4",
+            "operator": "+",
+            "right": "2/3"
+          },
+          {
+            "id": "p3-c2",
+            "left": "1/8",
+            "operator": "+",
+            "right": "1/8"
+          },
+          {
+            "id": "p3-c3",
+            "left": "2",
+            "operator": "-",
+            "right": "2/9"
+          },
+          {
+            "id": "p3-c4",
+            "left": "13/15",
+            "operator": "-",
+            "right": "4/5"
+          },
+          {
+            "id": "p3-c5",
+            "left": "7/11",
+            "operator": "-",
+            "right": "5/11"
+          },
+          {
+            "id": "p3-c6",
+            "left": "9/2",
+            "operator": "-",
+            "right": "3"
+          },
+          {
+            "id": "p3-c7",
+            "left": "3/7",
+            "operator": "+",
+            "right": "5/21"
+          },
+          {
+            "id": "p3-c8",
+            "left": "1/2",
+            "operator": "-",
+            "right": "3/7"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p3-e1",
+            "display": "5 - 3/7 - 4/7",
+            "parts": [
+              "5",
+              "-",
+              "3/7",
+              "-",
+              "4/7"
+            ]
+          },
+          {
+            "id": "p3-e2",
+            "display": "1/6 + 3/8 + 5/8",
+            "parts": [
+              "1/6",
+              "+",
+              "3/8",
+              "+",
+              "5/8"
+            ]
+          },
+          {
+            "id": "p3-e3",
+            "display": "5/9 -（ 5/6 - 7/12 ）",
+            "parts": [
+              "5/9",
+              "-（",
+              "5/6",
+              "-",
+              "7/12",
+              "）"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p3-x1",
+            "display": "x - 3/8＝13/14"
+          },
+          {
+            "id": "p3-x2",
+            "display": "x + 9/25＝7/10 7/9 -x 1/6"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "按要求完成下列各题。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.画出三角形绕点O顺时针旋转90°和180°后的图形。",
+        "workAreaId": "p3-draw",
+        "images": [
+          "/static/worksheets/embeds/p3-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p3-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "小明用一根1m长的铁丝围成一个三角形，量得三角形的两条边长分别为1/4 m、3/8 m，第三条边长多少米？这是一个什么三角形？",
+        "workAreaId": "p3-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "五（1）班同学去井冈山参观学习，共用去10小时。其中路上用去的时间占1/5，吃午饭与休息时间共占3/10，剩下的是参观学习时间。参观学习时间占几分之几？",
+        "workAreaId": "p3-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p3-name",
+      "p3-class",
+      "p3-studentNo",
+      "p3-c1",
+      "p3-c2",
+      "p3-c3",
+      "p3-c4",
+      "p3-c5",
+      "p3-c6",
+      "p3-c7",
+      "p3-c8",
+      "p3-e1",
+      "p3-e2",
+      "p3-e3",
+      "p3-x1",
+      "p3-x2",
+      "p3-draw",
+      "p3-w1",
+      "p3-w2"
+    ]
+  },
+  "4": {
+    "id": 4,
+    "title": "五升六暑假衔接每日一练（4）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 4 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（4）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p4-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p4-class",
+            "label": "班级"
+          },
+          {
+            "id": "p4-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p4-c1",
+            "left": "7/12",
+            "operator": "-",
+            "right": "3/8"
+          },
+          {
+            "id": "p4-c2",
+            "left": "9/10",
+            "operator": "+",
+            "right": "11/10"
+          },
+          {
+            "id": "p4-c3",
+            "left": "6/7",
+            "operator": "-",
+            "right": "4/7"
+          },
+          {
+            "id": "p4-c4",
+            "left": "2/3",
+            "operator": "-",
+            "right": "2/5"
+          },
+          {
+            "id": "p4-c5",
+            "left": "7/10",
+            "operator": "-",
+            "right": "1/2"
+          },
+          {
+            "id": "p4-c6",
+            "left": "4/9",
+            "operator": "+",
+            "right": "2/9"
+          },
+          {
+            "id": "p4-c7",
+            "left": "3/4",
+            "operator": "-",
+            "right": "5/8"
+          },
+          {
+            "id": "p4-c8",
+            "left": "2/9",
+            "operator": "+",
+            "right": "4/27"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p4-e1",
+            "display": "4/3 -（ 2/5 + 3/10 ）",
+            "parts": [
+              "4/3",
+              "-（",
+              "2/5",
+              "+",
+              "3/10",
+              "）"
+            ]
+          },
+          {
+            "id": "p4-e2",
+            "display": "5/7 + 1/4 - 9/14",
+            "parts": [
+              "5/7",
+              "+",
+              "1/4",
+              "-",
+              "9/14"
+            ]
+          },
+          {
+            "id": "p4-e3",
+            "display": "3/4 + 3/6 - 5/8",
+            "parts": [
+              "3/4",
+              "+",
+              "3/6",
+              "-",
+              "5/8"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p4-x1",
+            "display": "x + 7/16＝3/4"
+          },
+          {
+            "id": "p4-x2",
+            "display": "2x - 3/10＝7/10"
+          },
+          {
+            "id": "p4-x3",
+            "display": "x-（ 1/2 + 1/3 ）＝5/6"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "永欣服装店和亮冉服装店2025年下半年销售皮衣情况统计图如图所"
+      },
+      {
+        "type": "task-work",
+        "title": "示。 （1）这是一幅（ ）统计图。 （2）从图上看，（ ）月是销售皮衣的淡季。 （3）11月份，亮冉服装店的销售量比永欣服装店多 （ ）件。 （4）（ ）月份，永欣服装店与亮冉服装店的销 售量最接近。",
+        "workAreaId": "p4-s4",
+        "images": [
+          "/static/worksheets/embeds/p4-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p4-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "tag": "思维题",
+        "text": "在一个底面积是3.6 平方分米的玻璃容器中放入一个土豆和一个西红柿（土豆和西红柿完全浸没在水中），水面上升0.4 分米，取出西红柿后，水面又下降0.15 分米，土豆的体积是多少？",
+        "workAreaId": "p4-w1"
+      }
+    ],
+    "answerFieldIds": [
+      "p4-name",
+      "p4-class",
+      "p4-studentNo",
+      "p4-c1",
+      "p4-c2",
+      "p4-c3",
+      "p4-c4",
+      "p4-c5",
+      "p4-c6",
+      "p4-c7",
+      "p4-c8",
+      "p4-e1",
+      "p4-e2",
+      "p4-e3",
+      "p4-x1",
+      "p4-x2",
+      "p4-x3",
+      "p4-s4",
+      "p4-w1"
+    ]
+  },
+  "5": {
+    "id": 5,
+    "title": "五升六暑假衔接每日一练（5）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 5 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（5）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p5-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p5-class",
+            "label": "班级"
+          },
+          {
+            "id": "p5-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p5-c1",
+            "left": "1/5",
+            "operator": "+",
+            "right": "2/5"
+          },
+          {
+            "id": "p5-c2",
+            "left": "7/9",
+            "operator": "-",
+            "right": "4/9"
+          },
+          {
+            "id": "p5-c3",
+            "left": "1/3",
+            "operator": "+",
+            "right": "1/6"
+          },
+          {
+            "id": "p5-c4",
+            "left": "11/12",
+            "operator": "-",
+            "right": "2/3"
+          },
+          {
+            "id": "p5-c5",
+            "left": "7/8",
+            "operator": "-",
+            "right": "5/6"
+          },
+          {
+            "id": "p5-c6",
+            "left": "2/7",
+            "operator": "-",
+            "right": "1/8"
+          },
+          {
+            "id": "p5-c7",
+            "left": "2",
+            "operator": "-",
+            "right": "2/5"
+          },
+          {
+            "id": "p5-c8",
+            "left": "3/4",
+            "operator": "+",
+            "right": "3/4"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p5-e1",
+            "display": "5/12 +（ 1/3 +",
+            "parts": [
+              "5/12",
+              "+（",
+              "1/3",
+              "+"
+            ]
+          },
+          {
+            "id": "p5-e2",
+            "display": "7/12 ） 7÷3－3÷7 99 × 0.75 +",
+            "parts": [
+              "7/12",
+              "）",
+              "7÷3－3÷7",
+              "99",
+              "×",
+              "0.75",
+              "+"
+            ]
+          },
+          {
+            "id": "p5-e3",
+            "display": "3/4",
+            "parts": [
+              "3/4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p5-x1",
+            "display": "x - 5/42＝8/21"
+          },
+          {
+            "id": "p5-x2",
+            "display": "x - 1/9 - 7/8＝5/9"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "求下面图形的体积和表面积。"
+      },
+      {
+        "type": "task-work",
+        "title": "求下面图形的体积和表面积。（单位:cm）",
+        "workAreaId": "p5-geo",
+        "images": [
+          "/static/worksheets/embeds/p5-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p5-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "聪聪读一本200页的《数学家的故事》，第一周读了这本书的7/10，第二周读了这本书的1/20，聪聪还剩下这本书的几分之几没有读？",
+        "workAreaId": "p5-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "一个果园的总面积是7/8公顷，其中种梨的地占5/14，种苹果的地占2/7，其余的地用来种其他果树。种其他果树的地占几分之几？",
+        "workAreaId": "p5-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p5-name",
+      "p5-class",
+      "p5-studentNo",
+      "p5-c1",
+      "p5-c2",
+      "p5-c3",
+      "p5-c4",
+      "p5-c5",
+      "p5-c6",
+      "p5-c7",
+      "p5-c8",
+      "p5-e1",
+      "p5-e2",
+      "p5-e3",
+      "p5-x1",
+      "p5-x2",
+      "p5-geo",
+      "p5-w1",
+      "p5-w2"
+    ]
+  },
+  "6": {
+    "id": 6,
+    "title": "五升六暑假衔接每日一练（6）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 6 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（6）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p6-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p6-class",
+            "label": "班级"
+          },
+          {
+            "id": "p6-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p6-c1",
+            "left": "3/8",
+            "operator": "+",
+            "right": "1/8"
+          },
+          {
+            "id": "p6-c2",
+            "left": "4/9",
+            "operator": "+",
+            "right": "5/9"
+          },
+          {
+            "id": "p6-c3",
+            "left": "7/12",
+            "operator": "-",
+            "right": "5/12"
+          },
+          {
+            "id": "p6-c4",
+            "left": "1",
+            "operator": "-",
+            "right": "4/7"
+          },
+          {
+            "id": "p6-c5",
+            "left": "3/8",
+            "operator": "-",
+            "right": "1/4"
+          },
+          {
+            "id": "p6-c6",
+            "left": "3",
+            "operator": "+",
+            "right": "2/5"
+          },
+          {
+            "id": "p6-c7",
+            "left": "7/6",
+            "operator": "-",
+            "right": "1/2"
+          },
+          {
+            "id": "p6-c8",
+            "left": "1/2",
+            "operator": "+",
+            "right": "1/3"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p6-e1",
+            "display": "5/6 + 1/2 - 1/3",
+            "parts": [
+              "5/6",
+              "+",
+              "1/2",
+              "-",
+              "1/3"
+            ]
+          },
+          {
+            "id": "p6-e2",
+            "display": "5 - 3/7 - 4/7",
+            "parts": [
+              "5",
+              "-",
+              "3/7",
+              "-",
+              "4/7"
+            ]
+          },
+          {
+            "id": "p6-e3",
+            "display": "7/9 + 1/5 + 2/9 + 4/5",
+            "parts": [
+              "7/9",
+              "+",
+              "1/5",
+              "+",
+              "2/9",
+              "+",
+              "4/5"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p6-x1",
+            "display": "x + 7/16＝3/4"
+          },
+          {
+            "id": "p6-x2",
+            "display": "x + 3/4＝7/8"
+          },
+          {
+            "id": "p6-x3",
+            "display": "x - 2/7＝0.3 + 0.5"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "计算下面各图形的体积。"
+      },
+      {
+        "type": "task-work",
+        "title": "（1） （2）",
+        "workAreaId": "p6-s4",
+        "images": [
+          "/static/worksheets/embeds/p6-img1.jpeg",
+          "/static/worksheets/embeds/p6-img2.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p6-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "学校合唱社团不到40人。他们排练时每行排5人或者每行排7人，都没有剩余。这个合唱团最多有多少人？",
+        "workAreaId": "p6-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "聪聪看一本故事书，第一天看了全书的4/12，第二天看了全书的5/12。（1）两天看了全书的几分之几？（2）还剩全书的几分之几没有看？",
+        "workAreaId": "p6-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p6-name",
+      "p6-class",
+      "p6-studentNo",
+      "p6-c1",
+      "p6-c2",
+      "p6-c3",
+      "p6-c4",
+      "p6-c5",
+      "p6-c6",
+      "p6-c7",
+      "p6-c8",
+      "p6-e1",
+      "p6-e2",
+      "p6-e3",
+      "p6-x1",
+      "p6-x2",
+      "p6-x3",
+      "p6-s4",
+      "p6-w1",
+      "p6-w2"
+    ]
+  },
+  "7": {
+    "id": 7,
+    "title": "五升六暑假衔接每日一练（7）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 7 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（7）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p7-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p7-class",
+            "label": "班级"
+          },
+          {
+            "id": "p7-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p7-c1",
+            "left": "4/9",
+            "operator": "+",
+            "right": "5/9"
+          },
+          {
+            "id": "p7-c2",
+            "left": "11/12",
+            "operator": "-",
+            "right": "7/12"
+          },
+          {
+            "id": "p7-c3",
+            "left": "10/21",
+            "operator": "-",
+            "right": "1/7"
+          },
+          {
+            "id": "p7-c4",
+            "left": "7/8",
+            "operator": "-",
+            "right": "0.45"
+          },
+          {
+            "id": "p7-c5",
+            "left": "5/9",
+            "operator": "+",
+            "right": "5/6"
+          },
+          {
+            "id": "p7-c6",
+            "left": "2",
+            "operator": "-",
+            "right": "3/4"
+          },
+          {
+            "id": "p7-c7",
+            "left": "2/3",
+            "operator": "+",
+            "right": "7/12"
+          },
+          {
+            "id": "p7-c8",
+            "left": "1/11",
+            "operator": "+",
+            "right": "10/11"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p7-e1",
+            "display": "3/7 + 3/8 + 5/8",
+            "parts": [
+              "3/7",
+              "+",
+              "3/8",
+              "+",
+              "5/8"
+            ]
+          },
+          {
+            "id": "p7-e2",
+            "display": "9/20 + 3/8 - 3/4",
+            "parts": [
+              "9/20",
+              "+",
+              "3/8",
+              "-",
+              "3/4"
+            ]
+          },
+          {
+            "id": "p7-e3",
+            "display": "5/6 - 5/9 + 4/9",
+            "parts": [
+              "5/6",
+              "-",
+              "5/9",
+              "+",
+              "4/9"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p7-x1",
+            "display": "x + 3/8＝2/3"
+          },
+          {
+            "id": "p7-x2",
+            "display": "x - 3/4＝5/12 13/6 -x 5/6"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "操作与思考。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.将图形A先绕点O逆时针旋转90°再向右平移5格，作出旋转后的图形B。",
+        "workAreaId": "p7-draw",
+        "images": [
+          "/static/worksheets/embeds/p7-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p7-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "一个长方体玻璃容器，从里面量长为3dm，宽为3dm，高为2dm，向容器中倒入10.8L水，再把一个土豆完全浸没在水中（水未溢出），这时测得容器内水面的高度是12.5cm。这个土豆的体积是多少？",
+        "workAreaId": "p7-w1"
+      }
+    ],
+    "answerFieldIds": [
+      "p7-name",
+      "p7-class",
+      "p7-studentNo",
+      "p7-c1",
+      "p7-c2",
+      "p7-c3",
+      "p7-c4",
+      "p7-c5",
+      "p7-c6",
+      "p7-c7",
+      "p7-c8",
+      "p7-e1",
+      "p7-e2",
+      "p7-e3",
+      "p7-x1",
+      "p7-x2",
+      "p7-draw",
+      "p7-w1"
+    ]
+  },
+  "8": {
+    "id": 8,
+    "title": "五升六暑假衔接每日一练（8）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 8 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（8）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p8-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p8-class",
+            "label": "班级"
+          },
+          {
+            "id": "p8-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p8-c1",
+            "left": "5/4",
+            "operator": "-",
+            "right": "3/8"
+          },
+          {
+            "id": "p8-c2",
+            "left": "1/2",
+            "operator": "+",
+            "right": "1/3"
+          },
+          {
+            "id": "p8-c3",
+            "left": "3/4",
+            "operator": "-",
+            "right": "1/2"
+          },
+          {
+            "id": "p8-c4",
+            "left": "5/8",
+            "operator": "-",
+            "right": "1/4"
+          },
+          {
+            "id": "p8-c5",
+            "left": "1/5",
+            "operator": "+",
+            "right": "1/4"
+          },
+          {
+            "id": "p8-c6",
+            "left": "1/4",
+            "operator": "-",
+            "right": "1/5"
+          },
+          {
+            "id": "p8-c7",
+            "left": "3/11",
+            "operator": "+",
+            "right": "6/11"
+          },
+          {
+            "id": "p8-c8",
+            "left": "1",
+            "operator": "-",
+            "right": "1/5 + 4/5"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p8-e1",
+            "display": "2/5 + 1/3 + 3/5 1/7",
+            "parts": [
+              "2/5",
+              "+",
+              "1/3",
+              "+",
+              "3/5",
+              "1/7"
+            ]
+          },
+          {
+            "id": "p8-e2",
+            "display": "8 - 1/4 - 3/4",
+            "parts": [
+              "8",
+              "-",
+              "1/4",
+              "-",
+              "3/4"
+            ]
+          },
+          {
+            "id": "p8-e3",
+            "display": "5/8 + 1/12 - 7/24",
+            "parts": [
+              "5/8",
+              "+",
+              "1/12",
+              "-",
+              "7/24"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p8-x1",
+            "display": "x + 1/4＝7/8"
+          },
+          {
+            "id": "p8-x2",
+            "display": "x - 5/6＝1/12 2/5 + x 14/15"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "按照要求，动手操作。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.画出把图①绕O点逆时针旋转90°后的图形。 2.画出把图②绕O点顺时针旋转90°后的图形。",
+        "workAreaId": "p8-draw",
+        "images": [
+          "/static/worksheets/embeds/p8-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p8-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "小亮一天在学校的时间是6小时，其中上课用去的时间占2/5，早读和课间休息用去的时间占3/8，其余的时间是运动的时间，运动的时间占几分之几？",
+        "workAreaId": "p8-w1"
+      }
+    ],
+    "answerFieldIds": [
+      "p8-name",
+      "p8-class",
+      "p8-studentNo",
+      "p8-c1",
+      "p8-c2",
+      "p8-c3",
+      "p8-c4",
+      "p8-c5",
+      "p8-c6",
+      "p8-c7",
+      "p8-c8",
+      "p8-e1",
+      "p8-e2",
+      "p8-e3",
+      "p8-x1",
+      "p8-x2",
+      "p8-draw",
+      "p8-w1"
+    ]
+  },
+  "9": {
+    "id": 9,
+    "title": "五升六暑假衔接每日一练（9）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 9 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（9）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p9-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p9-class",
+            "label": "班级"
+          },
+          {
+            "id": "p9-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p9-c1",
+            "left": "1/5",
+            "operator": "+",
+            "right": "1/7"
+          },
+          {
+            "id": "p9-c2",
+            "left": "1",
+            "operator": "-",
+            "right": "7/11"
+          },
+          {
+            "id": "p9-c3",
+            "left": "2/5",
+            "operator": "-",
+            "right": "3/10"
+          },
+          {
+            "id": "p9-c4",
+            "left": "53",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p9-c5",
+            "left": "1/3",
+            "operator": "+",
+            "right": "1/8"
+          },
+          {
+            "id": "p9-c6",
+            "left": "3/4",
+            "operator": "-",
+            "right": "4/7"
+          },
+          {
+            "id": "p9-c7",
+            "left": "8/9",
+            "operator": "-",
+            "right": "1/3"
+          },
+          {
+            "id": "p9-c8",
+            "left": "0.62",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p9-e1",
+            "display": "3/20 + 8/15 + 17/20 + 1/15",
+            "parts": [
+              "3/20",
+              "+",
+              "8/15",
+              "+",
+              "17/20",
+              "+",
+              "1/15"
+            ]
+          },
+          {
+            "id": "p9-e2",
+            "display": "5/24 +（ 19/24 - 3/8 ）",
+            "parts": [
+              "5/24",
+              "+（",
+              "19/24",
+              "-",
+              "3/8",
+              "）"
+            ]
+          },
+          {
+            "id": "p9-e3",
+            "display": "5/6 -（ 1/3 + 2/9 ）",
+            "parts": [
+              "5/6",
+              "-（",
+              "1/3",
+              "+",
+              "2/9",
+              "）"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p9-x1",
+            "display": "x + 3/5＝3/4"
+          },
+          {
+            "id": "p9-x2",
+            "display": "x - 7/10＝3/8 2/3 -x - 1/4 1/3"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "下面是好运公司2017年各月利润情况统计图。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.（ ）月利润最多，是（ ）万元。（ ）月利润最少，是（ ）万元。 2.11月和12月利润相差（ ）万元。 3.（ ）月至（ ）月利润持续上升。 4.第一季度平均每月的利润是多少万元？",
+        "workAreaId": "p9-s4",
+        "images": [
+          "/static/worksheets/embeds/p9-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p9-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "运送一批货物，第一天运了3/8吨，比第二天少运1/5吨。两天一共运了多少吨？第三天运的比前两天运的总和少1/4吨。第三天运了多少吨？",
+        "workAreaId": "p9-w1"
+      }
+    ],
+    "answerFieldIds": [
+      "p9-name",
+      "p9-class",
+      "p9-studentNo",
+      "p9-c1",
+      "p9-c2",
+      "p9-c3",
+      "p9-c4",
+      "p9-c5",
+      "p9-c6",
+      "p9-c7",
+      "p9-c8",
+      "p9-e1",
+      "p9-e2",
+      "p9-e3",
+      "p9-x1",
+      "p9-x2",
+      "p9-s4",
+      "p9-w1"
+    ]
+  },
+  "10": {
+    "id": 10,
+    "title": "五升六暑假衔接每日一练（10）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 10 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（10）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p10-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p10-class",
+            "label": "班级"
+          },
+          {
+            "id": "p10-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p10-c1",
+            "left": "1",
+            "operator": "-",
+            "right": "3/7"
+          },
+          {
+            "id": "p10-c2",
+            "left": "3/10",
+            "operator": "+",
+            "right": "1/10"
+          },
+          {
+            "id": "p10-c3",
+            "left": "0.25",
+            "operator": "+",
+            "right": "1/4"
+          },
+          {
+            "id": "p10-c4",
+            "left": "2",
+            "operator": "-",
+            "right": "5/13 - 8/13"
+          },
+          {
+            "id": "p10-c5",
+            "left": "1/6",
+            "operator": "-",
+            "right": "1/7"
+          },
+          {
+            "id": "p10-c6",
+            "left": "7/9",
+            "operator": "+",
+            "right": "2/9"
+          },
+          {
+            "id": "p10-c7",
+            "left": "5/6",
+            "operator": "+",
+            "right": "3/8"
+          },
+          {
+            "id": "p10-c8",
+            "left": "0.32",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p10-e1",
+            "display": "9/10 +（ 2/3 - 1/5 ）",
+            "parts": [
+              "9/10",
+              "+（",
+              "2/3",
+              "-",
+              "1/5",
+              "）"
+            ]
+          },
+          {
+            "id": "p10-e2",
+            "display": "5/9 - 3/8 + 4/9",
+            "parts": [
+              "5/9",
+              "-",
+              "3/8",
+              "+",
+              "4/9"
+            ]
+          },
+          {
+            "id": "p10-e3",
+            "display": "11/12 - 2/3 + 1/12 - 1/3",
+            "parts": [
+              "11/12",
+              "-",
+              "2/3",
+              "+",
+              "1/12",
+              "-",
+              "1/3"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p10-x1",
+            "display": "x + 1/4＝5/8 8/9 -x 1/6"
+          },
+          {
+            "id": "p10-x2",
+            "display": "2x - 1/6＝2/5 6"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "动手操作。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.把梯形先向下平移3格，再向右平移5格，分别画出平移后的图形。 2.把三角形绕点A按顺时针方向旋转90°，画出旋转后的图形。",
+        "workAreaId": "p10-draw",
+        "images": [
+          "/static/worksheets/embeds/p10-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p10-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "一块长方形铁皮（如下图），从四个角各切掉一个边长为4厘米的正方体，然后做成一个无盖的盒子，这个盒子的底面积是多少？它的容积是多少升？",
+        "workAreaId": "p10-w1",
+        "image": "/static/worksheets/embeds/p10-img2.jpeg"
+      }
+    ],
+    "answerFieldIds": [
+      "p10-name",
+      "p10-class",
+      "p10-studentNo",
+      "p10-c1",
+      "p10-c2",
+      "p10-c3",
+      "p10-c4",
+      "p10-c5",
+      "p10-c6",
+      "p10-c7",
+      "p10-c8",
+      "p10-e1",
+      "p10-e2",
+      "p10-e3",
+      "p10-x1",
+      "p10-x2",
+      "p10-draw",
+      "p10-w1"
+    ]
+  },
+  "11": {
+    "id": 11,
+    "title": "五升六暑假衔接每日一练（11）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 11 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（11）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p11-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p11-class",
+            "label": "班级"
+          },
+          {
+            "id": "p11-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p11-c1",
+            "left": "2/5",
+            "operator": "+",
+            "right": "4/5"
+          },
+          {
+            "id": "p11-c2",
+            "left": "3/8",
+            "operator": "-",
+            "right": "1/8"
+          },
+          {
+            "id": "p11-c3",
+            "left": "1/5",
+            "operator": "+",
+            "right": "1/20"
+          },
+          {
+            "id": "p11-c4",
+            "left": "5/7",
+            "operator": "+",
+            "right": "3/4 + 2/7"
+          },
+          {
+            "id": "p11-c5",
+            "left": "5/7",
+            "operator": "-",
+            "right": "1/2"
+          },
+          {
+            "id": "p11-c6",
+            "left": "2/3",
+            "operator": "-",
+            "right": "1/6"
+          },
+          {
+            "id": "p11-c7",
+            "left": "5/13",
+            "operator": "-",
+            "right": "2/13"
+          },
+          {
+            "id": "p11-c8",
+            "left": "1/5 11",
+            "operator": "-",
+            "right": "6/11"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p11-e1",
+            "display": "2/13 + 13/18 + 11/13 + 5/18",
+            "parts": [
+              "2/13",
+              "+",
+              "13/18",
+              "+",
+              "11/13",
+              "+",
+              "5/18"
+            ]
+          },
+          {
+            "id": "p11-e2",
+            "display": "18/11 －（ 16/17 - 4/11 ）",
+            "parts": [
+              "18/11",
+              "－（",
+              "16/17",
+              "-",
+              "4/11",
+              "）"
+            ]
+          },
+          {
+            "id": "p11-e3",
+            "display": "1/2 + 2/5 - 3/10 + 0.6",
+            "parts": [
+              "1/2",
+              "+",
+              "2/5",
+              "-",
+              "3/10",
+              "+",
+              "0.6"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p11-x1",
+            "display": "x -0.4＝1/5"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "操作题。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.画出将小鱼绕点O顺时针旋转90°后的图形，再将旋转后的图形向右平移5格。",
+        "workAreaId": "p11-draw",
+        "images": [
+          "/static/worksheets/embeds/p11-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p11-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "有三根木棍，分别长120cm、150cm和180cm，要把它们分别截成长度相等的小段，且每根木棍都没有剩余。每小段木棍最长多少厘米？一共可以截成多少段？",
+        "workAreaId": "p11-w1"
+      }
+    ],
+    "answerFieldIds": [
+      "p11-name",
+      "p11-class",
+      "p11-studentNo",
+      "p11-c1",
+      "p11-c2",
+      "p11-c3",
+      "p11-c4",
+      "p11-c5",
+      "p11-c6",
+      "p11-c7",
+      "p11-c8",
+      "p11-e1",
+      "p11-e2",
+      "p11-e3",
+      "p11-x1",
+      "p11-draw",
+      "p11-w1"
+    ]
+  },
+  "12": {
+    "id": 12,
+    "title": "五升六暑假衔接每日一练（12）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 12 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（12）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p12-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p12-class",
+            "label": "班级"
+          },
+          {
+            "id": "p12-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p12-c1",
+            "left": "0.52",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p12-c2",
+            "left": "1",
+            "operator": "-",
+            "right": "4/5"
+          },
+          {
+            "id": "p12-c3",
+            "left": "3/10",
+            "operator": "+",
+            "right": "1/2"
+          },
+          {
+            "id": "p12-c4",
+            "left": "11",
+            "operator": "-",
+            "right": "5/11 - 6/11"
+          },
+          {
+            "id": "p12-c5",
+            "left": "63",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p12-c6",
+            "left": "5/6",
+            "operator": "+",
+            "right": "3/4"
+          },
+          {
+            "id": "p12-c7",
+            "left": "7/6",
+            "operator": "-",
+            "right": "5/8"
+          },
+          {
+            "id": "p12-c8",
+            "left": "1/2",
+            "operator": "+",
+            "right": "3/5 + 3/4"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p12-e1",
+            "display": "5/8 -（ 9/20 - 1/5 ）",
+            "parts": [
+              "5/8",
+              "-（",
+              "9/20",
+              "-",
+              "1/5",
+              "）"
+            ]
+          },
+          {
+            "id": "p12-e2",
+            "display": "7/23 + 8/11 - 5/11 + 16/23",
+            "parts": [
+              "7/23",
+              "+",
+              "8/11",
+              "-",
+              "5/11",
+              "+",
+              "16/23"
+            ]
+          },
+          {
+            "id": "p12-e3",
+            "display": "5/6 +（ 5/6 - 3/4 ）",
+            "parts": [
+              "5/6",
+              "+（",
+              "5/6",
+              "-",
+              "3/4",
+              "）"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": []
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "操作题。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.已知下面长方形面积是3平方米，请在图中表示出 3 5平方米（用阴影表示）。 2.如图是8个小正方体拼成的图形，画出从不同方向看到的形状。",
+        "workAreaId": "p12-draw",
+        "images": [
+          "/static/worksheets/embeds/p12-img1.jpeg",
+          "/static/worksheets/embeds/p12-img2.jpeg",
+          "/static/worksheets/embeds/p12-img3.jpeg",
+          "/static/worksheets/embeds/p12-img4.jpeg",
+          "/static/worksheets/embeds/p12-img5.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p12-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "五（1）班有41人，大课间活动中，有10人跳绳，25人踢毽子，其他同学在跑步跳绳和踢毽子的人数共占全班人数的几分之几？跑步的人数占全班人数的几分之几？",
+        "workAreaId": "p12-w1"
+      }
+    ],
+    "answerFieldIds": [
+      "p12-name",
+      "p12-class",
+      "p12-studentNo",
+      "p12-c1",
+      "p12-c2",
+      "p12-c3",
+      "p12-c4",
+      "p12-c5",
+      "p12-c6",
+      "p12-c7",
+      "p12-c8",
+      "p12-e1",
+      "p12-e2",
+      "p12-e3",
+      "p12-draw",
+      "p12-w1"
+    ]
+  },
+  "13": {
+    "id": 13,
+    "title": "五升六暑假衔接每日一练（13）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 13 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（13）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p13-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p13-class",
+            "label": "班级"
+          },
+          {
+            "id": "p13-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p13-c1",
+            "left": "1/5",
+            "operator": "+",
+            "right": "2/5"
+          },
+          {
+            "id": "p13-c2",
+            "left": "1/8",
+            "operator": "+",
+            "right": "3/8"
+          },
+          {
+            "id": "p13-c3",
+            "left": "7/11",
+            "operator": "+",
+            "right": "4/11"
+          },
+          {
+            "id": "p13-c4",
+            "left": "1/2",
+            "operator": "-",
+            "right": "1/10"
+          },
+          {
+            "id": "p13-c5",
+            "left": "5/6",
+            "operator": "-",
+            "right": "3/8"
+          },
+          {
+            "id": "p13-c6",
+            "left": "5/8",
+            "operator": "-",
+            "right": "1/8"
+          },
+          {
+            "id": "p13-c7",
+            "left": "2",
+            "operator": "-",
+            "right": "4/7"
+          },
+          {
+            "id": "p13-c8",
+            "left": "4/9",
+            "operator": "+",
+            "right": "2/3 - 4/9 + 1/3"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p13-e1",
+            "display": "2/3 + 5/12 + 1/3 + 7/12",
+            "parts": [
+              "2/3",
+              "+",
+              "5/12",
+              "+",
+              "1/3",
+              "+",
+              "7/12"
+            ]
+          },
+          {
+            "id": "p13-e2",
+            "display": "13/5 - 7/12 - 5/12",
+            "parts": [
+              "13/5",
+              "-",
+              "7/12",
+              "-",
+              "5/12"
+            ]
+          },
+          {
+            "id": "p13-e3",
+            "display": "10/13 - 1/2 + 3/13",
+            "parts": [
+              "10/13",
+              "-",
+              "1/2",
+              "+",
+              "3/13"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p13-x1",
+            "display": "x - 3/8＝1/10 3/12 + x 5/8 13/7 + 2x 20/7"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "计算下面这个物体的表面积和体积。"
+      },
+      {
+        "type": "task-work",
+        "title": "计算下面这个物体的表面积和体积。",
+        "workAreaId": "p13-geo",
+        "images": [
+          "/static/worksheets/embeds/p13-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p13-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "小雨喝了一杯纯果汁的1/5，之后加满水，又喝了这杯的1/3。再加满水，又喝了半杯。又加满水，最后把这杯都喝了。小雨喝的纯果汁多，还是水多？",
+        "workAreaId": "p13-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "五（1）班有40人，课间活动中，有9人跳绳，19人踢毽子，其他同学在跑步，跑步的同学占全班人数的几分之几？",
+        "workAreaId": "p13-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p13-name",
+      "p13-class",
+      "p13-studentNo",
+      "p13-c1",
+      "p13-c2",
+      "p13-c3",
+      "p13-c4",
+      "p13-c5",
+      "p13-c6",
+      "p13-c7",
+      "p13-c8",
+      "p13-e1",
+      "p13-e2",
+      "p13-e3",
+      "p13-x1",
+      "p13-geo",
+      "p13-w1",
+      "p13-w2"
+    ]
+  },
+  "14": {
+    "id": 14,
+    "title": "五升六暑假衔接每日一练（14）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 14 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（14）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p14-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p14-class",
+            "label": "班级"
+          },
+          {
+            "id": "p14-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p14-c1",
+            "left": "1/3",
+            "operator": "+",
+            "right": "1/4"
+          },
+          {
+            "id": "p14-c2",
+            "left": "7/11",
+            "operator": "+",
+            "right": "4/11"
+          },
+          {
+            "id": "p14-c3",
+            "left": "3/5",
+            "operator": "-",
+            "right": "1/3"
+          },
+          {
+            "id": "p14-c4",
+            "left": "1/2",
+            "operator": "+",
+            "right": "1/6"
+          },
+          {
+            "id": "p14-c5",
+            "left": "2/5",
+            "operator": "+",
+            "right": "3/4"
+          },
+          {
+            "id": "p14-c6",
+            "left": "5/4",
+            "operator": "-",
+            "right": "3/8"
+          },
+          {
+            "id": "p14-c7",
+            "left": "3/4",
+            "operator": "+",
+            "right": "0.8"
+          },
+          {
+            "id": "p14-c8",
+            "left": "1",
+            "operator": "-",
+            "right": "2/9"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p14-e1",
+            "display": "4/5 + 5/17 + 1/5",
+            "parts": [
+              "4/5",
+              "+",
+              "5/17",
+              "+",
+              "1/5"
+            ]
+          },
+          {
+            "id": "p14-e2",
+            "display": "4/5 -（ 3/4 - 1/5 ）",
+            "parts": [
+              "4/5",
+              "-（",
+              "3/4",
+              "-",
+              "1/5",
+              "）"
+            ]
+          },
+          {
+            "id": "p14-e3",
+            "display": "11/9 -（ 5/12 + 2/9 ）",
+            "parts": [
+              "11/9",
+              "-（",
+              "5/12",
+              "+",
+              "2/9",
+              "）"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p14-x1",
+            "display": "x + 1/8＝7/8"
+          },
+          {
+            "id": "p14-x2",
+            "display": "x - 7/24＝1/3"
+          },
+          {
+            "id": "p14-x3",
+            "display": "x-（ 1/3 + 1/4 ）＝5/12"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "把下面的小数化成分数。"
+      },
+      {
+        "type": "task-work",
+        "title": "0.75＝ 0.47＝ 0.875＝ 0.413＝",
+        "workAreaId": "p14-s4",
+        "images": []
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      }
+    ],
+    "answerFieldIds": [
+      "p14-name",
+      "p14-class",
+      "p14-studentNo",
+      "p14-c1",
+      "p14-c2",
+      "p14-c3",
+      "p14-c4",
+      "p14-c5",
+      "p14-c6",
+      "p14-c7",
+      "p14-c8",
+      "p14-e1",
+      "p14-e2",
+      "p14-e3",
+      "p14-x1",
+      "p14-x2",
+      "p14-x3",
+      "p14-s4"
+    ]
+  },
+  "15": {
+    "id": 15,
+    "title": "五升六暑假衔接每日一练（15）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 15 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（15）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p15-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p15-class",
+            "label": "班级"
+          },
+          {
+            "id": "p15-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p15-c1",
+            "left": "2",
+            "operator": "-",
+            "right": "3/7"
+          },
+          {
+            "id": "p15-c2",
+            "left": "8/11",
+            "operator": "+",
+            "right": "5/11"
+          },
+          {
+            "id": "p15-c3",
+            "left": "8÷0.4",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p15-c4",
+            "left": "4/9",
+            "operator": "+",
+            "right": "3/8 - 4/9 + 3/8"
+          },
+          {
+            "id": "p15-c5",
+            "left": "4/5",
+            "operator": "+",
+            "right": "1.8﹦ 3/10 - 2/15"
+          },
+          {
+            "id": "p15-c6",
+            "left": "1.25×80",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p15-c7",
+            "left": "0.33",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p15-e1",
+            "display": "15/11 +（ 16/17 - 4/11 ）",
+            "parts": [
+              "15/11",
+              "+（",
+              "16/17",
+              "-",
+              "4/11",
+              "）"
+            ]
+          },
+          {
+            "id": "p15-e2",
+            "display": "1/2 + 3/4 + 1/4",
+            "parts": [
+              "1/2",
+              "+",
+              "3/4",
+              "+",
+              "1/4"
+            ]
+          },
+          {
+            "id": "p15-e3",
+            "display": "7/9 - 2/3 + 2/9",
+            "parts": [
+              "7/9",
+              "-",
+              "2/3",
+              "+",
+              "2/9"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": []
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "在方格纸上画出分别从正面、上面和左面看到的图形。"
+      },
+      {
+        "type": "task-work",
+        "title": "上面 左面",
+        "workAreaId": "p15-s4",
+        "images": [
+          "/static/worksheets/embeds/p15-img1.jpeg",
+          "/static/worksheets/embeds/p15-img2.jpeg",
+          "/static/worksheets/embeds/p15-img3.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p15-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "一根铁丝，第一次剪去2/5 m，第2次剪去3/4 m，还剩1/2 m。这根铁丝长多少米？",
+        "workAreaId": "p15-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "五（1）班有36人，五（2）班有42人，两个班一起去参加植树活动，要求按班分组，每个班每组人数同样多且没有剩余，每组最多有多少人？两个班各能分多少组？",
+        "workAreaId": "p15-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p15-name",
+      "p15-class",
+      "p15-studentNo",
+      "p15-c1",
+      "p15-c2",
+      "p15-c3",
+      "p15-c4",
+      "p15-c5",
+      "p15-c6",
+      "p15-c7",
+      "p15-e1",
+      "p15-e2",
+      "p15-e3",
+      "p15-s4",
+      "p15-w1",
+      "p15-w2"
+    ]
+  },
+  "16": {
+    "id": 16,
+    "title": "五升六暑假衔接每日一练（16）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 16 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（16）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p16-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p16-class",
+            "label": "班级"
+          },
+          {
+            "id": "p16-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p16-c1",
+            "left": "7/8",
+            "operator": "+",
+            "right": "1/8"
+          },
+          {
+            "id": "p16-c2",
+            "left": "7/18",
+            "operator": "+",
+            "right": "1/9"
+          },
+          {
+            "id": "p16-c3",
+            "left": "12/5",
+            "operator": "-",
+            "right": "2/5"
+          },
+          {
+            "id": "p16-c4",
+            "left": "0.8",
+            "operator": "-",
+            "right": "1/2"
+          },
+          {
+            "id": "p16-c5",
+            "left": "1/3",
+            "operator": "-",
+            "right": "1/4"
+          },
+          {
+            "id": "p16-c6",
+            "left": "2",
+            "operator": "-",
+            "right": "5/6"
+          },
+          {
+            "id": "p16-c7",
+            "left": "3/4",
+            "operator": "+",
+            "right": "0.75"
+          },
+          {
+            "id": "p16-c8",
+            "left": "0.33",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p16-e1",
+            "display": "1/3 +（ 3/8 - 1/4 ）",
+            "parts": [
+              "1/3",
+              "+（",
+              "3/8",
+              "-",
+              "1/4",
+              "）"
+            ]
+          },
+          {
+            "id": "p16-e2",
+            "display": "8/3 - 1/4 - 3/4",
+            "parts": [
+              "8/3",
+              "-",
+              "1/4",
+              "-",
+              "3/4"
+            ]
+          },
+          {
+            "id": "p16-e3",
+            "display": "4/9 - 1/7 + 2/3",
+            "parts": [
+              "4/9",
+              "-",
+              "1/7",
+              "+",
+              "2/3"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p16-x1",
+            "display": "0.8x-0.5x＝2.7 2/5 + 2x＝6.4 5/9 + x 11/12 - 1/6"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "画出三角形AOB绕点O顺时针或逆时针旋转后的图形。"
+      },
+      {
+        "type": "task-work",
+        "title": "（1）顺时针旋转90°。 （2）逆时针旋转180°。",
+        "workAreaId": "p16-draw",
+        "images": [
+          "/static/worksheets/embeds/p16-img1.jpeg",
+          "/static/worksheets/embeds/p16-img2.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p16-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "豆类食品的蛋白质含量较高，经常食用有益十八件健康。黄豆的蛋白质含量大约占2/5，蚕豆的蛋白质含量大约占1/4。黄豆和蚕豆哪个蛋白质含量比较高？",
+        "workAreaId": "p16-w1"
+      }
+    ],
+    "answerFieldIds": [
+      "p16-name",
+      "p16-class",
+      "p16-studentNo",
+      "p16-c1",
+      "p16-c2",
+      "p16-c3",
+      "p16-c4",
+      "p16-c5",
+      "p16-c6",
+      "p16-c7",
+      "p16-c8",
+      "p16-e1",
+      "p16-e2",
+      "p16-e3",
+      "p16-x1",
+      "p16-draw",
+      "p16-w1"
+    ]
+  },
+  "17": {
+    "id": 17,
+    "title": "五升六暑假衔接每日一练（17）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 17 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（17）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p17-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p17-class",
+            "label": "班级"
+          },
+          {
+            "id": "p17-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p17-c1",
+            "left": "1/9",
+            "operator": "+",
+            "right": "1/10"
+          },
+          {
+            "id": "p17-c2",
+            "left": "7/10",
+            "operator": "-",
+            "right": "1/5"
+          },
+          {
+            "id": "p17-c3",
+            "left": "5/6",
+            "operator": "-",
+            "right": "1/4"
+          },
+          {
+            "id": "p17-c4",
+            "left": "1/5 12",
+            "operator": "-",
+            "right": "13/12"
+          },
+          {
+            "id": "p17-c5",
+            "left": "3",
+            "operator": "-",
+            "right": "1 2/7"
+          },
+          {
+            "id": "p17-c6",
+            "left": "0.375",
+            "operator": "+",
+            "right": "5/8"
+          },
+          {
+            "id": "p17-c7",
+            "left": "0.33",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p17-c8",
+            "left": "1",
+            "operator": "-",
+            "right": "1/5 + 4/5"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p17-e1",
+            "display": "6 - 3/5 - 2/5",
+            "parts": [
+              "6",
+              "-",
+              "3/5",
+              "-",
+              "2/5"
+            ]
+          },
+          {
+            "id": "p17-e2",
+            "display": "5/6 +（ 7/8 - 5/6 ）",
+            "parts": [
+              "5/6",
+              "+（",
+              "7/8",
+              "-",
+              "5/6",
+              "）"
+            ]
+          },
+          {
+            "id": "p17-e3",
+            "display": "7/9 + 2/13 - 2/9 + 11/13",
+            "parts": [
+              "7/9",
+              "+",
+              "2/13",
+              "-",
+              "2/9",
+              "+",
+              "11/13"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p17-x1",
+            "display": "x - 7/12＝2/3"
+          },
+          {
+            "id": "p17-x2",
+            "display": "x + 0.5 - 2/5＝1.1"
+          },
+          {
+            "id": "p17-x3",
+            "display": "2x - 1/7＝6/7"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "求最大公因数"
+      },
+      {
+        "type": "task-work",
+        "title": "88和12 15和11 13和26",
+        "workAreaId": "p17-s4",
+        "images": [
+          "/static/worksheets/embeds/p17-img1.jpeg",
+          "/static/worksheets/embeds/p17-img2.jpeg",
+          "/static/worksheets/embeds/p17-img3.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p17-img1.jpeg"
+      }
+    ],
+    "answerFieldIds": [
+      "p17-name",
+      "p17-class",
+      "p17-studentNo",
+      "p17-c1",
+      "p17-c2",
+      "p17-c3",
+      "p17-c4",
+      "p17-c5",
+      "p17-c6",
+      "p17-c7",
+      "p17-c8",
+      "p17-e1",
+      "p17-e2",
+      "p17-e3",
+      "p17-x1",
+      "p17-x2",
+      "p17-x3",
+      "p17-s4"
+    ]
+  },
+  "18": {
+    "id": 18,
+    "title": "五升六暑假衔接每日一练（18）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 18 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（18）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p18-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p18-class",
+            "label": "班级"
+          },
+          {
+            "id": "p18-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p18-c1",
+            "left": "4/5",
+            "operator": "+",
+            "right": "3/4"
+          },
+          {
+            "id": "p18-c2",
+            "left": "1",
+            "operator": "-",
+            "right": "3/7"
+          },
+          {
+            "id": "p18-c3",
+            "left": "5/7",
+            "operator": "-",
+            "right": "1/8 + 2/7"
+          },
+          {
+            "id": "p18-c4",
+            "left": "43",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p18-c5",
+            "left": "5/11",
+            "operator": "-",
+            "right": "4/11"
+          },
+          {
+            "id": "p18-c6",
+            "left": "3/8",
+            "operator": "-",
+            "right": "0.375"
+          },
+          {
+            "id": "p18-c7",
+            "left": "1",
+            "operator": "-",
+            "right": "7/12 - 5/12"
+          },
+          {
+            "id": "p18-c8",
+            "left": "4",
+            "operator": "+",
+            "right": "4+4"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p18-e1",
+            "display": "2 -1.75 - 1/4",
+            "parts": [
+              "2",
+              "-1.75",
+              "-",
+              "1/4"
+            ]
+          },
+          {
+            "id": "p18-e2",
+            "display": "11/12 -（ 11/18 - 1/12 ） 1/1",
+            "parts": [
+              "11/12",
+              "-（",
+              "11/18",
+              "-",
+              "1/12",
+              "）",
+              "1/1"
+            ]
+          },
+          {
+            "id": "p18-e3",
+            "display": "2 - 5/8 + 3/8",
+            "parts": [
+              "2",
+              "-",
+              "5/8",
+              "+",
+              "3/8"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p18-x1",
+            "display": "2x - 6/13＝6/7 13/11 12 -x 5/6"
+          },
+          {
+            "id": "p18-x2",
+            "display": "x-（0.25 + 3/7 ）＝5/28"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "下面图形分别从上、左、正面看到的形状是什么？方格中画出来。"
+      },
+      {
+        "type": "task-work",
+        "title": "下面图形分别从上、左、正面看到的形状是什么？方格中画出来。",
+        "workAreaId": "p18-draw",
+        "images": [
+          "/static/worksheets/embeds/p18-img1.jpeg",
+          "/static/worksheets/embeds/p18-img2.jpeg",
+          "/static/worksheets/embeds/p18-img3.jpeg",
+          "/static/worksheets/embeds/p18-img4.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p18-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "小明喝一杯纯牛奶，第一次喝了这杯纯牛奶的1/3后，她想把它加工成奶茶，所以往里面加满了红茶。第二次又喝了这杯的1/2，再加红茶，第三次一饮而尽。小明一共喝了多少杯纯牛奶和多少杯红茶？",
+        "workAreaId": "p18-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "某学校办公楼装修，第一个月完成全工程的3/8，第一个月比第二个月少完成全工程的1/6，剩下的工程在第三个月完成，第三个月完成全工程的几分之几？",
+        "workAreaId": "p18-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p18-name",
+      "p18-class",
+      "p18-studentNo",
+      "p18-c1",
+      "p18-c2",
+      "p18-c3",
+      "p18-c4",
+      "p18-c5",
+      "p18-c6",
+      "p18-c7",
+      "p18-c8",
+      "p18-e1",
+      "p18-e2",
+      "p18-e3",
+      "p18-x1",
+      "p18-x2",
+      "p18-draw",
+      "p18-w1",
+      "p18-w2"
+    ]
+  },
+  "19": {
+    "id": 19,
+    "title": "五升六暑假衔接每日一练（19）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 19 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（19）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p19-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p19-class",
+            "label": "班级"
+          },
+          {
+            "id": "p19-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p19-c1",
+            "left": "4/5",
+            "operator": "+",
+            "right": "3/5"
+          },
+          {
+            "id": "p19-c2",
+            "left": "2/3",
+            "operator": "-",
+            "right": "1/6"
+          },
+          {
+            "id": "p19-c3",
+            "left": "5/9",
+            "operator": "+",
+            "right": "2/9 + 8/9"
+          },
+          {
+            "id": "p19-c4",
+            "left": "1",
+            "operator": "-",
+            "right": "5/16 - 1/16"
+          },
+          {
+            "id": "p19-c5",
+            "left": "11/19",
+            "operator": "+",
+            "right": "8/19"
+          },
+          {
+            "id": "p19-c6",
+            "left": "1/6",
+            "operator": "-",
+            "right": "1/7"
+          },
+          {
+            "id": "p19-c7",
+            "left": "9/10",
+            "operator": "-",
+            "right": "4/5"
+          },
+          {
+            "id": "p19-c8",
+            "left": "11/12",
+            "operator": "-",
+            "right": "3/8 - 1/8 + 1/12"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p19-e1",
+            "display": "3/5 -（ 3/4 -",
+            "parts": [
+              "3/5",
+              "-（",
+              "3/4",
+              "-"
+            ]
+          },
+          {
+            "id": "p19-e2",
+            "display": "2/5 ） 4.6×5.2+0.48×46 6.75 -",
+            "parts": [
+              "2/5",
+              "）",
+              "4.6×5.2+0.48×46",
+              "6.75",
+              "-"
+            ]
+          },
+          {
+            "id": "p19-e3",
+            "display": "3/7 + 4.25 - 4/7",
+            "parts": [
+              "3/7",
+              "+",
+              "4.25",
+              "-",
+              "4/7"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p19-x1",
+            "display": "x + 3/4＝32.5"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "操作与实践。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.以直线MN为对称轴作图形①的轴对称图形，得到图形②。 2.将图形①绕点O顺时针旋转90°，得到图形③。 3.将图形③向右平移6格，得到图形④。",
+        "workAreaId": "p19-draw",
+        "images": [
+          "/static/worksheets/embeds/p19-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p19-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "tag": "思维题",
+        "text": "一次聚餐共用了75个碗，每人一碗饭，两人一碗菜，三人一碗汤，四人一碗水果，这次聚餐共有多少人？",
+        "workAreaId": "p19-w1"
+      }
+    ],
+    "answerFieldIds": [
+      "p19-name",
+      "p19-class",
+      "p19-studentNo",
+      "p19-c1",
+      "p19-c2",
+      "p19-c3",
+      "p19-c4",
+      "p19-c5",
+      "p19-c6",
+      "p19-c7",
+      "p19-c8",
+      "p19-e1",
+      "p19-e2",
+      "p19-e3",
+      "p19-x1",
+      "p19-draw",
+      "p19-w1"
+    ]
+  },
+  "20": {
+    "id": 20,
+    "title": "五升六暑假衔接每日一练（20）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 20 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（20）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p20-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p20-class",
+            "label": "班级"
+          },
+          {
+            "id": "p20-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p20-c1",
+            "left": "0.8",
+            "operator": "+",
+            "right": "1/5"
+          },
+          {
+            "id": "p20-c2",
+            "left": "1/7",
+            "operator": "+",
+            "right": "1/5"
+          },
+          {
+            "id": "p20-c3",
+            "left": "3/5",
+            "operator": "-",
+            "right": "5/10"
+          },
+          {
+            "id": "p20-c4",
+            "left": "1",
+            "operator": "-",
+            "right": "1/8 - 3/8"
+          },
+          {
+            "id": "p20-c5",
+            "left": "1/3",
+            "operator": "-",
+            "right": "1/9"
+          },
+          {
+            "id": "p20-c6",
+            "left": "2",
+            "operator": "-",
+            "right": "9/14"
+          },
+          {
+            "id": "p20-c7",
+            "left": "7/15",
+            "operator": "+",
+            "right": "1/5"
+          },
+          {
+            "id": "p20-c8",
+            "left": "3/7",
+            "operator": "+",
+            "right": "1/5 - 3/7 + 4/5"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p20-e1",
+            "display": "0.7 × 2.4 + 7/10 × 7.6 5/14 -（ 2",
+            "parts": [
+              "0.7",
+              "×",
+              "2.4",
+              "+",
+              "7/10",
+              "×",
+              "7.6",
+              "5/14",
+              "-（",
+              "2"
+            ]
+          },
+          {
+            "id": "p20-e2",
+            "display": "7 - 1/5 ） 0.25 + 6/13 +",
+            "parts": [
+              "7",
+              "-",
+              "1/5",
+              "）",
+              "0.25",
+              "+",
+              "6/13",
+              "+"
+            ]
+          },
+          {
+            "id": "p20-e3",
+            "display": "1/4 + 7/13",
+            "parts": [
+              "1/4",
+              "+",
+              "7/13"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p20-x1",
+            "display": "x + 3/4＝32.5"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "操作与实践。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.画出图形A绕点O逆时针旋转90°所得到的图形B。 2.画出图形B先向右平移4个单位，再向下平移2个 单位后的图形C。",
+        "workAreaId": "p20-draw",
+        "images": [
+          "/static/worksheets/embeds/p20-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p20-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "小华骑车从家去相距5千米的图书馆借书，根据下面的折线统计图填空。（1）小华去图书馆的路上停车（）分钟，在图书馆借书用了（）分钟。（2）返回时的平均速度是多少？（3）求小华骑车往返的平均速度是多少。（不含停车时间）",
+        "workAreaId": "p20-w1",
+        "image": "/static/worksheets/embeds/p20-img2.jpeg"
+      }
+    ],
+    "answerFieldIds": [
+      "p20-name",
+      "p20-class",
+      "p20-studentNo",
+      "p20-c1",
+      "p20-c2",
+      "p20-c3",
+      "p20-c4",
+      "p20-c5",
+      "p20-c6",
+      "p20-c7",
+      "p20-c8",
+      "p20-e1",
+      "p20-e2",
+      "p20-e3",
+      "p20-x1",
+      "p20-draw",
+      "p20-w1"
+    ]
+  },
+  "21": {
+    "id": 21,
+    "title": "五升六暑假衔接每日一练（21）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 21 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（21）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p21-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p21-class",
+            "label": "班级"
+          },
+          {
+            "id": "p21-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p21-c1",
+            "left": "1",
+            "operator": "-",
+            "right": "1/2"
+          },
+          {
+            "id": "p21-c2",
+            "left": "3.2",
+            "operator": "+",
+            "right": "1.78"
+          },
+          {
+            "id": "p21-c3",
+            "left": "1/5",
+            "operator": "-",
+            "right": "1/6"
+          },
+          {
+            "id": "p21-c4",
+            "left": "3/5",
+            "operator": "-",
+            "right": "0.6﹦ 1/6 + 1/7"
+          },
+          {
+            "id": "p21-c5",
+            "left": "0.48÷120",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p21-c6",
+            "left": "- 1/3",
+            "operator": "+",
+            "right": "1/2"
+          },
+          {
+            "id": "p21-c7",
+            "left": "1/5 ＋ 1/6",
+            "operator": "-",
+            "right": "1/5 ＋ 1/6"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p21-e1",
+            "display": "7/15 + 7/8 + 4/15 + 1/8",
+            "parts": [
+              "7/15",
+              "+",
+              "7/8",
+              "+",
+              "4/15",
+              "+",
+              "1/8"
+            ]
+          },
+          {
+            "id": "p21-e2",
+            "display": "3/4 - 1/6 + 1/4",
+            "parts": [
+              "3/4",
+              "-",
+              "1/6",
+              "+",
+              "1/4"
+            ]
+          },
+          {
+            "id": "p21-e3",
+            "display": "2/9 +（ 3/4 - 1/2 ）",
+            "parts": [
+              "2/9",
+              "+（",
+              "3/4",
+              "-",
+              "1/2",
+              "）"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p21-x1",
+            "display": "x-（ 2/3 + 1/4 ）＝11/12 7/10 + x + 1/2 15/8"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "操作与实践。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.在方格图中以O 为顶点画一个简单的几何图形（长方形、正方形、直角三角形 等），再将这个几何图形绕点O 顺时针旋转90°，画出旋转后的图形并涂上阴 影。",
+        "workAreaId": "p21-draw",
+        "images": [
+          "/static/worksheets/embeds/p21-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p21-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "一块菜地，用它的3/8种白菜，用它的7/12种白萝卜，剩下的地种胡萝卜。种胡萝卜地的面积占总面积的几分之几？",
+        "workAreaId": "p21-w1"
+      }
+    ],
+    "answerFieldIds": [
+      "p21-name",
+      "p21-class",
+      "p21-studentNo",
+      "p21-c1",
+      "p21-c2",
+      "p21-c3",
+      "p21-c4",
+      "p21-c5",
+      "p21-c6",
+      "p21-c7",
+      "p21-e1",
+      "p21-e2",
+      "p21-e3",
+      "p21-x1",
+      "p21-draw",
+      "p21-w1"
+    ]
+  },
+  "22": {
+    "id": 22,
+    "title": "五升六暑假衔接每日一练（22）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 22 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（22）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p22-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p22-class",
+            "label": "班级"
+          },
+          {
+            "id": "p22-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p22-c1",
+            "left": "1/5",
+            "operator": "+",
+            "right": "1/7"
+          },
+          {
+            "id": "p22-c2",
+            "left": "7/9",
+            "operator": "-",
+            "right": "1/9"
+          },
+          {
+            "id": "p22-c3",
+            "left": "0.95",
+            "operator": "-",
+            "right": "3/5"
+          },
+          {
+            "id": "p22-c4",
+            "left": "3/4",
+            "operator": "-",
+            "right": "4/7"
+          },
+          {
+            "id": "p22-c5",
+            "left": "2",
+            "operator": "-",
+            "right": "5/14"
+          },
+          {
+            "id": "p22-c6",
+            "left": "1",
+            "operator": "-",
+            "right": "11/23 - 12/23"
+          },
+          {
+            "id": "p22-c7",
+            "left": "1/3",
+            "operator": "-",
+            "right": "1/8"
+          },
+          {
+            "id": "p22-c8",
+            "left": "1/3",
+            "operator": "+",
+            "right": "8/9 - 1/3"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p22-e1",
+            "display": "5 - 3/7 - 4/7",
+            "parts": [
+              "5",
+              "-",
+              "3/7",
+              "-",
+              "4/7"
+            ]
+          },
+          {
+            "id": "p22-e2",
+            "display": "1/6 + 3/8 + 5/8",
+            "parts": [
+              "1/6",
+              "+",
+              "3/8",
+              "+",
+              "5/8"
+            ]
+          },
+          {
+            "id": "p22-e3",
+            "display": "5/9 -（ 5/6 - 7/12 ）",
+            "parts": [
+              "5/9",
+              "-（",
+              "5/6",
+              "-",
+              "7/12",
+              "）"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p22-x1",
+            "display": "x - 1/6 - 1/4＝5/8"
+          },
+          {
+            "id": "p22-x2",
+            "display": "x - 1/3 + 5/12＝8/15"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "下面是长方体的展开图，请求出这个长方体的表面积。"
+      },
+      {
+        "type": "task-work",
+        "title": "下面是长方体的展开图，请求出这个长方体的表面积。",
+        "workAreaId": "p22-geo",
+        "images": [
+          "/static/worksheets/embeds/p22-img1.jpeg",
+          "/static/worksheets/embeds/p22-img2.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p22-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "小明看一本书，第一天看了全书的1/3，第二天看了全书的2/5，没看的占全书的几分之几？",
+        "workAreaId": "p22-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "妈妈用一个长方体容器泡腊八蒜，从里面量这个容器长10cm，宽8cm，妈妈向这个容器里倒了一些醋，正好出现左右两个正方形的面（如图①）。这时妈妈又将一些蒜瓣放入醋中，恰好又出现了前后两个面是正方形（如图②），这些蒜的体积是多少立方厘米？",
+        "workAreaId": "p22-w2",
+        "image": "/static/worksheets/embeds/p22-img3.jpeg"
+      }
+    ],
+    "answerFieldIds": [
+      "p22-name",
+      "p22-class",
+      "p22-studentNo",
+      "p22-c1",
+      "p22-c2",
+      "p22-c3",
+      "p22-c4",
+      "p22-c5",
+      "p22-c6",
+      "p22-c7",
+      "p22-c8",
+      "p22-e1",
+      "p22-e2",
+      "p22-e3",
+      "p22-x1",
+      "p22-x2",
+      "p22-geo",
+      "p22-w1",
+      "p22-w2"
+    ]
+  },
+  "23": {
+    "id": 23,
+    "title": "五升六暑假衔接每日一练（23）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 23 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（23）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p23-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p23-class",
+            "label": "班级"
+          },
+          {
+            "id": "p23-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p23-c1",
+            "left": "1/3",
+            "operator": "-",
+            "right": "1/4"
+          },
+          {
+            "id": "p23-c2",
+            "left": "1/5",
+            "operator": "+",
+            "right": "1/6"
+          },
+          {
+            "id": "p23-c3",
+            "left": "3/4",
+            "operator": "-",
+            "right": "1/2"
+          },
+          {
+            "id": "p23-c4",
+            "left": "3/4",
+            "operator": "+",
+            "right": "1/2 + 1/4"
+          },
+          {
+            "id": "p23-c5",
+            "left": "2/5",
+            "operator": "-",
+            "right": "3/10"
+          },
+          {
+            "id": "p23-c6",
+            "left": "4/15",
+            "operator": "-",
+            "right": "1/5"
+          },
+          {
+            "id": "p23-c7",
+            "left": "1/2",
+            "operator": "-",
+            "right": "1/10"
+          },
+          {
+            "id": "p23-c8",
+            "left": "7/9",
+            "operator": "-",
+            "right": "2/3 + 2/9"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p23-e1",
+            "display": "5/7 - 9/14 + 3/28",
+            "parts": [
+              "5/7",
+              "-",
+              "9/14",
+              "+",
+              "3/28"
+            ]
+          },
+          {
+            "id": "p23-e2",
+            "display": "3/5 -（ 2/15 + 1/3 ）",
+            "parts": [
+              "3/5",
+              "-（",
+              "2/15",
+              "+",
+              "1/3",
+              "）"
+            ]
+          },
+          {
+            "id": "p23-e3",
+            "display": "1/8 + 3/7 + 7/8",
+            "parts": [
+              "1/8",
+              "+",
+              "3/7",
+              "+",
+              "7/8"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p23-x1",
+            "display": "x + 3/4＝7/8 11/12 -x 5/18"
+          },
+          {
+            "id": "p23-x2",
+            "display": "x - 4/7＝2"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "用分解质因数的方法求下面各组数的最大公因数和最小公倍数。"
+      },
+      {
+        "type": "task-work",
+        "title": "（1）10 和9 （2）14 和42 （3）26 和39",
+        "workAreaId": "p23-s4",
+        "images": [
+          "/static/worksheets/embeds/p23-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p23-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "在下面方格中画出图①绕点C顺时针旋转90°后的图形②。",
+        "workAreaId": "p23-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "画出图形①先向右平移9格，再向下平移2格后的图形③。",
+        "workAreaId": "p23-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p23-name",
+      "p23-class",
+      "p23-studentNo",
+      "p23-c1",
+      "p23-c2",
+      "p23-c3",
+      "p23-c4",
+      "p23-c5",
+      "p23-c6",
+      "p23-c7",
+      "p23-c8",
+      "p23-e1",
+      "p23-e2",
+      "p23-e3",
+      "p23-x1",
+      "p23-x2",
+      "p23-s4",
+      "p23-w1",
+      "p23-w2"
+    ]
+  },
+  "24": {
+    "id": 24,
+    "title": "五升六暑假衔接每日一练（24）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 24 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（24）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p24-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p24-class",
+            "label": "班级"
+          },
+          {
+            "id": "p24-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p24-c1",
+            "left": "2/11",
+            "operator": "+",
+            "right": "5/11"
+          },
+          {
+            "id": "p24-c2",
+            "left": "5/12",
+            "operator": "-",
+            "right": "1/12"
+          },
+          {
+            "id": "p24-c3",
+            "left": "1/3",
+            "operator": "-",
+            "right": "1/5"
+          },
+          {
+            "id": "p24-c4",
+            "left": "5/8",
+            "operator": "+",
+            "right": "3/8"
+          },
+          {
+            "id": "p24-c5",
+            "left": "4",
+            "operator": "+",
+            "right": "2/5"
+          },
+          {
+            "id": "p24-c6",
+            "left": "1",
+            "operator": "-",
+            "right": "3÷5"
+          },
+          {
+            "id": "p24-c7",
+            "left": "2/3",
+            "operator": "-",
+            "right": "5/6 + 1/3"
+          },
+          {
+            "id": "p24-c8",
+            "left": "2",
+            "operator": "-",
+            "right": "2/7 - 5/7"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p24-e1",
+            "display": "3/4 - 1/2 + 2/3",
+            "parts": [
+              "3/4",
+              "-",
+              "1/2",
+              "+",
+              "2/3"
+            ]
+          },
+          {
+            "id": "p24-e2",
+            "display": "19/20 -（ 1/4 + 2/5 ）",
+            "parts": [
+              "19/20",
+              "-（",
+              "1/4",
+              "+",
+              "2/5",
+              "）"
+            ]
+          },
+          {
+            "id": "p24-e3",
+            "display": "3/7 +（ 5/6 + 2/7 ）",
+            "parts": [
+              "3/7",
+              "+（",
+              "5/6",
+              "+",
+              "2/7",
+              "）"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "列竖式计算。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p24-x1",
+            "display": "x + 2/7＝3/4"
+          },
+          {
+            "id": "p24-x2",
+            "display": "x-（ 1/2 + 2/3 ）＝5/6"
+          },
+          {
+            "id": "p24-x3",
+            "display": "x - 3/5＝9/8"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "动手做一做。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.画出图形A绕点O顺时针旋转180°后得到的图形B。 2.把图形A先向右平移10格，再向下平移4格得到图形C。",
+        "workAreaId": "p24-draw",
+        "images": [
+          "/static/worksheets/embeds/p24-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p24-img1.jpeg"
+      }
+    ],
+    "answerFieldIds": [
+      "p24-name",
+      "p24-class",
+      "p24-studentNo",
+      "p24-c1",
+      "p24-c2",
+      "p24-c3",
+      "p24-c4",
+      "p24-c5",
+      "p24-c6",
+      "p24-c7",
+      "p24-c8",
+      "p24-e1",
+      "p24-e2",
+      "p24-e3",
+      "p24-x1",
+      "p24-x2",
+      "p24-x3",
+      "p24-draw"
+    ]
+  },
+  "25": {
+    "id": 25,
+    "title": "五升六暑假衔接每日一练（25）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "26 春五升六© 人教版",
+    "pageLabel": "第 25 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（25）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p25-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p25-class",
+            "label": "班级"
+          },
+          {
+            "id": "p25-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p25-c1",
+            "left": "1/3",
+            "operator": "+",
+            "right": "1/4"
+          },
+          {
+            "id": "p25-c2",
+            "left": "1/5",
+            "operator": "-",
+            "right": "1/7"
+          },
+          {
+            "id": "p25-c3",
+            "left": "2/11",
+            "operator": "+",
+            "right": "9/11"
+          },
+          {
+            "id": "p25-c4",
+            "left": "1",
+            "operator": "-",
+            "right": "1/10 - 3/10"
+          },
+          {
+            "id": "p25-c5",
+            "left": "1",
+            "operator": "-",
+            "right": "5/9"
+          },
+          {
+            "id": "p25-c6",
+            "left": "4/15",
+            "operator": "-",
+            "right": "1/5"
+          },
+          {
+            "id": "p25-c7",
+            "left": "1/6",
+            "operator": "+",
+            "right": "5/12"
+          },
+          {
+            "id": "p25-c8",
+            "left": "1/8",
+            "operator": "+",
+            "right": "2/3 + 7/8"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p25-e1",
+            "display": "17/25 + 5/6 + 8/25",
+            "parts": [
+              "17/25",
+              "+",
+              "5/6",
+              "+",
+              "8/25"
+            ]
+          },
+          {
+            "id": "p25-e2",
+            "display": "4/13 -（ 8/9 - 9/13 ）",
+            "parts": [
+              "4/13",
+              "-（",
+              "8/9",
+              "-",
+              "9/13",
+              "）"
+            ]
+          },
+          {
+            "id": "p25-e3",
+            "display": "5/21 + 2/11 + 16/21 + 9/11",
+            "parts": [
+              "5/21",
+              "+",
+              "2/11",
+              "+",
+              "16/21",
+              "+",
+              "9/11"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p25-x1",
+            "display": "x + 3/8＝17/24 2 x - 2/3 7/3 3/14 + x 3/4"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "操作与实践。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.请你把图形①或图形②绕A点逆时针旋转90°得到一个新的三角形，并在图中 画出来。 2.画出图形③绕O点顺时针方向旋转90° 后得到的图形。",
+        "workAreaId": "p25-draw",
+        "images": [
+          "/static/worksheets/embeds/p25-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p25-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "一盒围棋，4颗4颗数多3颗，6颗6颗数多5颗，15颗15颗数多14颗。如果这盒围棋子的数量在150至200颗之间，这盒围棋子有多少颗？",
+        "workAreaId": "p25-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "一个长方体如果高增加2cm，就变成棱长11cm的正方体，原来长方体的体积是多少立方厘米？",
+        "workAreaId": "p25-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p25-name",
+      "p25-class",
+      "p25-studentNo",
+      "p25-c1",
+      "p25-c2",
+      "p25-c3",
+      "p25-c4",
+      "p25-c5",
+      "p25-c6",
+      "p25-c7",
+      "p25-c8",
+      "p25-e1",
+      "p25-e2",
+      "p25-e3",
+      "p25-x1",
+      "p25-draw",
+      "p25-w1",
+      "p25-w2"
+    ]
+  },
+  "26": {
+    "id": 26,
+    "title": "五升六暑假衔接每日一练（26）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 26 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（26）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p26-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p26-class",
+            "label": "班级"
+          },
+          {
+            "id": "p26-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p26-c1",
+            "left": "1.25×80",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p26-c2",
+            "left": "7.3",
+            "operator": "+",
+            "right": "3.7"
+          },
+          {
+            "id": "p26-c3",
+            "left": "8÷0.2",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p26-c4",
+            "left": "0.43",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p26-c5",
+            "left": "3",
+            "operator": "-",
+            "right": "4/9"
+          },
+          {
+            "id": "p26-c6",
+            "left": "5/11",
+            "operator": "+",
+            "right": "6/11"
+          },
+          {
+            "id": "p26-c7",
+            "left": "3/5",
+            "operator": "-",
+            "right": "1/10"
+          },
+          {
+            "id": "p26-c8",
+            "left": "1/5",
+            "operator": "+",
+            "right": "1/6"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p26-e1",
+            "display": "4/15 + 7/12 + 11/15 1/3",
+            "parts": [
+              "4/15",
+              "+",
+              "7/12",
+              "+",
+              "11/15",
+              "1/3"
+            ]
+          },
+          {
+            "id": "p26-e2",
+            "display": "24 -（ 5/8 + 3/24 ）",
+            "parts": [
+              "24",
+              "-（",
+              "5/8",
+              "+",
+              "3/24",
+              "）"
+            ]
+          },
+          {
+            "id": "p26-e3",
+            "display": "1 - 7/10 - 1/5",
+            "parts": [
+              "1",
+              "-",
+              "7/10",
+              "-",
+              "1/5"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p26-x1",
+            "display": "5x + 4/5 x + 21/5 x＝78"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "求下列各组数的最大公因数和最小公倍数。"
+      },
+      {
+        "type": "task-work",
+        "title": "30和45 15和16 36和48 60和42",
+        "workAreaId": "p26-s4",
+        "images": [
+          "/static/worksheets/embeds/p26-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p26-img1.jpeg"
+      }
+    ],
+    "answerFieldIds": [
+      "p26-name",
+      "p26-class",
+      "p26-studentNo",
+      "p26-c1",
+      "p26-c2",
+      "p26-c3",
+      "p26-c4",
+      "p26-c5",
+      "p26-c6",
+      "p26-c7",
+      "p26-c8",
+      "p26-e1",
+      "p26-e2",
+      "p26-e3",
+      "p26-x1",
+      "p26-s4"
+    ]
+  },
+  "27": {
+    "id": 27,
+    "title": "五升六暑假衔接每日一练（27）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 27 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（27）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p27-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p27-class",
+            "label": "班级"
+          },
+          {
+            "id": "p27-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p27-c1",
+            "left": "5/8",
+            "operator": "+",
+            "right": "1/8"
+          },
+          {
+            "id": "p27-c2",
+            "left": "1",
+            "operator": "+",
+            "right": "6/13"
+          },
+          {
+            "id": "p27-c3",
+            "left": "1/4",
+            "operator": "-",
+            "right": "1/9"
+          },
+          {
+            "id": "p27-c4",
+            "left": "1",
+            "operator": "-",
+            "right": "3/7 + 4/7"
+          },
+          {
+            "id": "p27-c5",
+            "left": "2/5",
+            "operator": "+",
+            "right": "1/4"
+          },
+          {
+            "id": "p27-c6",
+            "left": "6/5",
+            "operator": "-",
+            "right": "1﹦ 2.4 × 5/12"
+          },
+          {
+            "id": "p27-c7",
+            "left": "1/2",
+            "operator": "+",
+            "right": "3/10 - 1/2 + 3/10"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p27-e1",
+            "display": "5/9 + 17/15 + 13/15 - 5/9",
+            "parts": [
+              "5/9",
+              "+",
+              "17/15",
+              "+",
+              "13/15",
+              "-",
+              "5/9"
+            ]
+          },
+          {
+            "id": "p27-e2",
+            "display": "16/9 -（ 4/5 + 7/9 ）",
+            "parts": [
+              "16/9",
+              "-（",
+              "4/5",
+              "+",
+              "7/9",
+              "）"
+            ]
+          },
+          {
+            "id": "p27-e3",
+            "display": "6/7 + 2/3 -（ 1/6 - 1/7 ）",
+            "parts": [
+              "6/7",
+              "+",
+              "2/3",
+              "-（",
+              "1/6",
+              "-",
+              "1/7",
+              "）"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p27-x1",
+            "display": "x - 5/6＝4/9 1 - 1/2 + x 5/9"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "求下列图形的体积。"
+      },
+      {
+        "type": "task-work",
+        "title": "1. 2.",
+        "workAreaId": "p27-s4",
+        "images": [
+          "/static/worksheets/embeds/p27-img1.jpeg",
+          "/static/worksheets/embeds/p27-img2.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p27-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "在“清理白色垃圾，倡导低碳生活”的活动中，四年级同学清理废塑料5/7 t，比五年级少清理1/3 t。两个年级一共清理废塑料多少吨？",
+        "workAreaId": "p27-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "tag": "思维题",
+        "text": "如图，一个长方体木块，从上部截去5cm后便成为一个正方体，这时表面积减少了160cm2.原来长方体的体积是多少立方厘米？",
+        "workAreaId": "p27-w2",
+        "image": "/static/worksheets/embeds/p27-img3.jpeg"
+      }
+    ],
+    "answerFieldIds": [
+      "p27-name",
+      "p27-class",
+      "p27-studentNo",
+      "p27-c1",
+      "p27-c2",
+      "p27-c3",
+      "p27-c4",
+      "p27-c5",
+      "p27-c6",
+      "p27-c7",
+      "p27-e1",
+      "p27-e2",
+      "p27-e3",
+      "p27-x1",
+      "p27-s4",
+      "p27-w1",
+      "p27-w2"
+    ]
+  },
+  "28": {
+    "id": 28,
+    "title": "五升六暑假衔接每日一练（28）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 28 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（28）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p28-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p28-class",
+            "label": "班级"
+          },
+          {
+            "id": "p28-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p28-c1",
+            "left": "0.75",
+            "operator": "+",
+            "right": "1/4"
+          },
+          {
+            "id": "p28-c2",
+            "left": "2/3",
+            "operator": "-",
+            "right": "1/6"
+          },
+          {
+            "id": "p28-c3",
+            "left": "3/5",
+            "operator": "+",
+            "right": "1/2"
+          },
+          {
+            "id": "p28-c4",
+            "left": "5/6",
+            "operator": "-",
+            "right": "1/6"
+          },
+          {
+            "id": "p28-c5",
+            "left": "4.6",
+            "operator": "+",
+            "right": "2/5"
+          },
+          {
+            "id": "p28-c6",
+            "left": "0.625",
+            "operator": "-",
+            "right": "5/8"
+          },
+          {
+            "id": "p28-c7",
+            "left": "5/9",
+            "operator": "+",
+            "right": "1/9"
+          },
+          {
+            "id": "p28-c8",
+            "left": "1/8",
+            "operator": "+",
+            "right": "0.875﹦"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p28-e1",
+            "display": "3/4 - 2/11 + 5/8 - 9/11",
+            "parts": [
+              "3/4",
+              "-",
+              "2/11",
+              "+",
+              "5/8",
+              "-",
+              "9/11"
+            ]
+          },
+          {
+            "id": "p28-e2",
+            "display": "4/3 - 2/5 - 3/10",
+            "parts": [
+              "4/3",
+              "-",
+              "2/5",
+              "-",
+              "3/10"
+            ]
+          },
+          {
+            "id": "p28-e3",
+            "display": "3/5 -（ 2/15 + 1/3 ）",
+            "parts": [
+              "3/5",
+              "-（",
+              "2/15",
+              "+",
+              "1/3",
+              "）"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p28-x1",
+            "display": "x + 2/3＝11/12 14/15 -x 3/5"
+          },
+          {
+            "id": "p28-x2",
+            "display": "x - 1/6＝2 - 4/5"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "写出下列各组数的最大公因数和最小公倍数。"
+      },
+      {
+        "type": "task-work",
+        "title": "36和24 15和35 63和27",
+        "workAreaId": "p28-s4",
+        "images": [
+          "/static/worksheets/embeds/p28-img1.jpeg",
+          "/static/worksheets/embeds/p28-img2.jpeg",
+          "/static/worksheets/embeds/p28-img3.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p28-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "（1）右图中一共有（）个小正方体。（2）在下面画出右图从正面、左面、上面看到的图形。",
+        "workAreaId": "p28-w1",
+        "image": "/static/worksheets/embeds/p28-img4.jpeg"
+      }
+    ],
+    "answerFieldIds": [
+      "p28-name",
+      "p28-class",
+      "p28-studentNo",
+      "p28-c1",
+      "p28-c2",
+      "p28-c3",
+      "p28-c4",
+      "p28-c5",
+      "p28-c6",
+      "p28-c7",
+      "p28-c8",
+      "p28-e1",
+      "p28-e2",
+      "p28-e3",
+      "p28-x1",
+      "p28-x2",
+      "p28-s4",
+      "p28-w1"
+    ]
+  },
+  "29": {
+    "id": 29,
+    "title": "五升六暑假衔接每日一练（29）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 29 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（29）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p29-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p29-class",
+            "label": "班级"
+          },
+          {
+            "id": "p29-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p29-c1",
+            "left": "2/9",
+            "operator": "+",
+            "right": "4/9"
+          },
+          {
+            "id": "p29-c2",
+            "left": "7/8",
+            "operator": "-",
+            "right": "5/8"
+          },
+          {
+            "id": "p29-c3",
+            "left": "1",
+            "operator": "-",
+            "right": "1/4"
+          },
+          {
+            "id": "p29-c4",
+            "left": "3",
+            "operator": "+",
+            "right": "2/11"
+          },
+          {
+            "id": "p29-c5",
+            "left": "1/3",
+            "operator": "+",
+            "right": "5/6"
+          },
+          {
+            "id": "p29-c6",
+            "left": "4/5",
+            "operator": "-",
+            "right": "1/15"
+          },
+          {
+            "id": "p29-c7",
+            "left": "1/3",
+            "operator": "+",
+            "right": "1/4"
+          },
+          {
+            "id": "p29-c8",
+            "left": "1/7",
+            "operator": "-",
+            "right": "1/8"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p29-e1",
+            "display": "1 - 1/6 - 3/8",
+            "parts": [
+              "1",
+              "-",
+              "1/6",
+              "-",
+              "3/8"
+            ]
+          },
+          {
+            "id": "p29-e2",
+            "display": "5/9 +（ 3/4 - 1/2 ）",
+            "parts": [
+              "5/9",
+              "+（",
+              "3/4",
+              "-",
+              "1/2",
+              "）"
+            ]
+          },
+          {
+            "id": "p29-e3",
+            "display": "4/11 + 1/4 + 7/11",
+            "parts": [
+              "4/11",
+              "+",
+              "1/4",
+              "+",
+              "7/11"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p29-x1",
+            "display": "x + 1/4＝5/6"
+          },
+          {
+            "id": "p29-x2",
+            "display": "x - 5/8＝1/5 9 + x 4/5"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "动手操作。"
+      },
+      {
+        "type": "task-work",
+        "title": "1.画出下图绕点O顺时针旋转90°后的图形。",
+        "workAreaId": "p29-draw",
+        "images": [
+          "/static/worksheets/embeds/p29-img1.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p29-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "杨梅水果店运来苹果3/4吨，运来橘子2/5吨，运来梨的质量比苹果和橘子的总质量少1/6吨，运来少吨？",
+        "workAreaId": "p29-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "小明有15盒巧克力，其中1盒是不合格产品（略轻一些），如果用天平称，至少称几次能保证把这个不合格产品找出来。",
+        "workAreaId": "p29-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p29-name",
+      "p29-class",
+      "p29-studentNo",
+      "p29-c1",
+      "p29-c2",
+      "p29-c3",
+      "p29-c4",
+      "p29-c5",
+      "p29-c6",
+      "p29-c7",
+      "p29-c8",
+      "p29-e1",
+      "p29-e2",
+      "p29-e3",
+      "p29-x1",
+      "p29-x2",
+      "p29-draw",
+      "p29-w1",
+      "p29-w2"
+    ]
+  },
+  "30": {
+    "id": 30,
+    "title": "五升六暑假衔接每日一练（30）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 30 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假衔接每日一练（30）",
+        "highlight": "暑假衔接"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p30-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p30-class",
+            "label": "班级"
+          },
+          {
+            "id": "p30-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p30-c1",
+            "left": "1/8",
+            "operator": "+",
+            "right": "5/8"
+          },
+          {
+            "id": "p30-c2",
+            "left": "4/9",
+            "operator": "+",
+            "right": "5/9"
+          },
+          {
+            "id": "p30-c3",
+            "left": "1/3",
+            "operator": "+",
+            "right": "1/5"
+          },
+          {
+            "id": "p30-c4",
+            "left": "9/13",
+            "operator": "-",
+            "right": "3/13"
+          },
+          {
+            "id": "p30-c5",
+            "left": "1",
+            "operator": "-",
+            "right": "11/23"
+          },
+          {
+            "id": "p30-c6",
+            "left": "13/36",
+            "operator": "-",
+            "right": "1/4"
+          },
+          {
+            "id": "p30-c7",
+            "left": "5/6",
+            "operator": "-",
+            "right": "3/8"
+          },
+          {
+            "id": "p30-c8",
+            "left": "15/9",
+            "operator": "-",
+            "right": "1"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p30-e1",
+            "display": "1/13 + 1/3 + 12/13",
+            "parts": [
+              "1/13",
+              "+",
+              "1/3",
+              "+",
+              "12/13"
+            ]
+          },
+          {
+            "id": "p30-e2",
+            "display": "1/9 + 1/7 + 6/7 + 8/9",
+            "parts": [
+              "1/9",
+              "+",
+              "1/7",
+              "+",
+              "6/7",
+              "+",
+              "8/9"
+            ]
+          },
+          {
+            "id": "p30-e3",
+            "display": "3/4 - 1/5 + 1/20",
+            "parts": [
+              "3/4",
+              "-",
+              "1/5",
+              "+",
+              "1/20"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解方程。"
+      },
+      {
+        "type": "equation-row",
+        "items": [
+          {
+            "id": "p30-x1",
+            "display": "x + 1/3＝2/5"
+          },
+          {
+            "id": "p30-x2",
+            "display": "x - 2/7＝3/5 12 + x 5/8"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "求下列图形的表面积和体积。"
+      },
+      {
+        "type": "task-work",
+        "title": "（1） （2）",
+        "workAreaId": "p30-s4",
+        "images": [
+          "/static/worksheets/embeds/p30-img1.jpeg",
+          "/static/worksheets/embeds/p30-img2.jpeg"
+        ],
+        "image": "/static/worksheets/embeds/p30-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "word-problem",
+        "index": 1,
+        "text": "表示时间的词“一弹指”约为7.2秒，“一瞬间”约为9/25秒，“一刹那“大约只有0.018秒。你能把这几个时间按照从短到长的顺序排列起来吗？",
+        "workAreaId": "p30-w1"
+      },
+      {
+        "type": "word-problem",
+        "index": 2,
+        "text": "实验小学的课外社团活动举办得如火如荼。在动手操作比赛中，小明用1.4 小时组装完一台小汽车模型，亭亭用4/3小时组装完一台同样的小汽车模型，谁组装得快些？",
+        "workAreaId": "p30-w2"
+      }
+    ],
+    "answerFieldIds": [
+      "p30-name",
+      "p30-class",
+      "p30-studentNo",
+      "p30-c1",
+      "p30-c2",
+      "p30-c3",
+      "p30-c4",
+      "p30-c5",
+      "p30-c6",
+      "p30-c7",
+      "p30-c8",
+      "p30-e1",
+      "p30-e2",
+      "p30-e3",
+      "p30-x1",
+      "p30-x2",
+      "p30-s4",
+      "p30-w1",
+      "p30-w2"
+    ]
+  },
+  "31": {
+    "id": 31,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 31 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p31-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p31-class",
+            "label": "班级"
+          },
+          {
+            "id": "p31-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "确定位置",
+        "hint": "（用有序数对确定位置）"
+      },
+      {
+        "type": "rich-section",
+        "title": "一.确定位置（用有序数对确定位置）",
+        "paragraphs": [],
+        "workAreaId": "p31-s1"
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "填空。"
+      },
+      {
+        "type": "rich-section",
+        "title": "一.填空。",
+        "paragraphs": [
+          "（1）刘强坐在教室的第4列、第1行，他的位置用数对表示是（4，1）;王兵在\n教室里的位置用数对表示是（2，7），他坐在第（\n）列、第（\n）行。\n（2）小雅和妈妈去看舞台剧，已知门票上的“5排7座”可以记作（7，5），小\n雅的座位在8排11座，可以记作（\n，）。妈妈的座位与小雅的座位在同一排\n且相邻，妈妈的座位可能是（，）或（，）。"
+        ],
+        "workAreaId": "p31-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "选一选。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.选一选。",
+        "paragraphs": [
+          "（1）李明坐在教室第6列、第3行，他的位置用有序数对表示是（6，3）。他前\n面一名同学的位置用有序数对表示是（\n）。\nA.（6，4）\nB.（6，2）\nC.（5，3）\nD.（7，3）\n（2）前进小学举办“班班有歌声”歌唱比赛。大合唱时红红站在第3列、第2\n行，用有序数对（3，2）表示，小明站在红红正后方第一个位置上，小明的位\n置用有序数对表示是（\n）。\nA.（3，1）\nB.（3，3）\nC.（4，3）\nD.（4，2）"
+        ],
+        "workAreaId": "p31-s3"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "填一填。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.填一填。",
+        "paragraphs": [
+          "1.成语是汉语中一种独特的表达方式。王老师要给学生温习成语，制作了一张文\n字卡片。\n（1）“富”在（\n）的位置，“心”在（\n）\n的位置。\n（2）“下”在（1，3）的位置，“非”在（2，1）的位置。请补全卡片。\n（3）从卡片中选取数对（，）、（\n）、（\n）和（\n）上的汉字，组\n成的成语是（\n）。",
+          "2.如图，已知平行四边形ABCD的面积是12cm 2，其中两个顶点B、D的位置用有\n序数对表示分别是（5，2）和（11，5）。那么顶点A的位置用数对表示是\n（，）。"
+        ],
+        "workAreaId": "p31-s4"
+      }
+    ],
+    "answerFieldIds": [
+      "p31-name",
+      "p31-class",
+      "p31-studentNo",
+      "p31-s1",
+      "p31-s2",
+      "p31-s3",
+      "p31-s4"
+    ]
+  },
+  "32": {
+    "id": 32,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 32 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p32-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p32-class",
+            "label": "班级"
+          },
+          {
+            "id": "p32-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "确定位置",
+        "hint": "（用方向和距离确定位置1）"
+      },
+      {
+        "type": "rich-section",
+        "title": "一.确定位置（用方向和距离确定位置1）",
+        "paragraphs": [],
+        "workAreaId": "p32-s1",
+        "image": "/static/worksheets/embeds/p32-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "根据下图填空。"
+      },
+      {
+        "type": "rich-section",
+        "title": "一.根据下图填空。",
+        "paragraphs": [
+          "（1）邮局在学校（\n）偏（\n）\n（\n）°方向上，距离是（\n）m。\n（2）书店在学校（\n）偏（\n）\n（\n）°方向上，距离是（\n）m。\n（3）图书馆在学校（\n）偏（\n）\n（\n）°方向上，距离是（\n）m。\n（4）电影院在学校（\n）偏（\n）\n（\n）°方向上，距离是（\n）m。"
+        ],
+        "workAreaId": "p32-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "下面描述错误的是（"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.下面描述错误的是（",
+        "paragraphs": [
+          "）。",
+          "A.体育馆在图书馆西偏北30°方向1500m处",
+          "B.博物馆在体育馆南偏西45°方向500m处",
+          "C.体育馆在博物馆东偏北45°方向500m处",
+          "D.图书馆在体育馆西偏南30°方向1500m处"
+        ],
+        "workAreaId": "p32-s3"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.解决问题。",
+        "paragraphs": [
+          "1.一架飞机位于A市东偏北60°方向上，距离A市大约有750千米，正以15千米/分\n的速度向A市飞来。\n（1）在平面图上标出飞机的具体位置。\n（2）这架飞机大约多少分钟后到达A市？\n（3）飞机到达A市后，将于中午飞往B市。B市位于A市南偏西30°方向上，距离\nA市450千米。请在平面图上标出B市的具体位置。"
+        ],
+        "workAreaId": "p32-s4"
+      }
+    ],
+    "answerFieldIds": [
+      "p32-name",
+      "p32-class",
+      "p32-studentNo",
+      "p32-s1",
+      "p32-s2",
+      "p32-s3",
+      "p32-s4"
+    ]
+  },
+  "33": {
+    "id": 33,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 33 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p33-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p33-class",
+            "label": "班级"
+          },
+          {
+            "id": "p33-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "确定位置",
+        "hint": "（用方向和距离确定位置2）"
+      },
+      {
+        "type": "rich-section",
+        "title": "一.确定位置（用方向和距离确定位置2）",
+        "paragraphs": [],
+        "workAreaId": "p33-s1",
+        "image": "/static/worksheets/embeds/p33-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "看图填空。"
+      },
+      {
+        "type": "rich-section",
+        "title": "一.看图填空。",
+        "paragraphs": [
+          "淘淘从家出发沿（\n）偏（\n）（\n）方向走（\n）m到苹苹家，然后\n淘淘和苹苹一起出发沿（\n）方向走（\n）m 到广场，再沿（\n）偏\n（\n）（\n）方向走（\n）m到超市，再沿（\n）方向走（\n）m到书\n亭，最后沿（\n）偏（\n）（\n）方向走（\n）m到达电影院。"
+        ],
+        "workAreaId": "p33-s2",
+        "image": "/static/worksheets/embeds/p33-img2.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "根据描述，在平面图上画出各场所的位置。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.根据描述，在平面图上画出各场所的位置。",
+        "paragraphs": [
+          "（1）动物园在学校北偏西30°方向500m处。",
+          "（2）科技馆在学校西偏南30°方向800m处。",
+          "（3）少年宫在学校东偏南45°方向600m处。"
+        ],
+        "workAreaId": "p33-s3",
+        "image": "/static/worksheets/embeds/p33-img3.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "根据下面的描述，在平面图上标出各场所的位置。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.根据下面的描述，在平面图上标出各场所的位置。",
+        "paragraphs": [
+          "（1）文化广场在电视塔的北偏东45°方向1000m处。",
+          "（2）体育场在电视塔的西偏南30°方向2250m处。",
+          "（3）动物园在电视塔的西偏北20°方向2000m处。",
+          "（4）科技馆在电视塔的东偏南40°方向1500m处。",
+          "（5）电视塔在丁丁家的北偏东20°方向1000m处。"
+        ],
+        "workAreaId": "p33-s4"
+      }
+    ],
+    "answerFieldIds": [
+      "p33-name",
+      "p33-class",
+      "p33-studentNo",
+      "p33-s1",
+      "p33-s2",
+      "p33-s3",
+      "p33-s4"
+    ]
+  },
+  "34": {
+    "id": 34,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 34 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p34-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p34-class",
+            "label": "班级"
+          },
+          {
+            "id": "p34-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "rich-section",
+        "title": "练习",
+        "paragraphs": [
+          "2026 五升六© 人教版\n第34 页共50 页\n五升六暑假作业（预习版）\n（整理和复习）\n1.若教室在体育馆东偏北40°方向上，则体育馆在教室（\n）方向上。\nA.北偏东40°\nB.东偏北50°\nC.西偏南40°\nD.南偏西40°\n2.如图是飞机的雷达屏幕，飞机M在机场东偏北30°方向50km处，下面描述错误\n的是（\n）。\nA.飞机A在机场北偏东30°方向40km处\nB.飞机B在机场北偏西30°方向20km处\nC.机场在飞机C东偏北30°方向50km处\nD.机场在飞机D南偏东60°方向60km处\n3.标一标，画一画。\n（1）超市在幸福小区北偏西40°方向3km处。\n（2）游泳馆在幸福小区南偏西30°方向1km处。\n（3）幸福小区在学校东偏南20°方向2.5km处。\n4.根据路线图回答问题。\n（1）同学们从军营大门出发，向（\n）\n偏（\n）（\n）°方向跑（\n）m到达训\n练场，接着向（\n）偏（\n）（\n）°方\n向跑（\n）m到达靶场，再向北偏东30°方向\n跑500m到达终点。\n5.如图，狗的位置在第2列、第2行，用有序数对（2，2）表示，你能用有序数对\n表示出兔、猪、马和牛的位置吗？\n鸡牛兔猴\n鸭猪虎鱼\n鹅狗象马\n鸟猫狮鹿"
+        ],
+        "workAreaId": "p34-work",
+        "image": "/static/worksheets/embeds/p34-img1.jpeg"
+      }
+    ],
+    "answerFieldIds": [
+      "p34-name",
+      "p34-class",
+      "p34-studentNo",
+      "p34-work"
+    ]
+  },
+  "35": {
+    "id": 35,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 35 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p35-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p35-class",
+            "label": "班级"
+          },
+          {
+            "id": "p35-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "rich-section",
+        "title": "练习",
+        "paragraphs": [
+          "2026 五升六© 人教版\n第35 页共50 页\n五升六暑假作业（预习版）\n（第一单元）\n1.在地图上，A市在B市的北偏西约30°的方向上，则B 市在A市的（\n）偏\n（\n）约（\n）°的方向上。\n2. 小明在小亮的西偏南30°方向200m 处，小军在小亮的西偏南30° 方向300m\n处，则小明在小军的（\n）处。\nA.西偏南30°方向500m\nB.西偏南30°方向100m\nC.东偏北30°方向500m\nD.东偏北30°方向100m\n3.（河北廊坊·几何直观）笑笑从教室出发，先沿东走30m到图书室，再沿东偏南\n20°方向走60m到食堂吃饭。笑笑吃完饭后沿原路返回教室，应从食堂出发，\n（\n）。\nA.先沿东偏南20°方向走60m到图书室，再沿东走30m到教室\nB.先沿西偏北20°方向走60m到图书室，再沿西走30m到教室\nC.先沿西偏北70°方向走60m到图书室，再沿西走30m到教室\n4.小华家和学校的位置如下图所示。\n（1）小华家附近有甲、乙、丙三座建筑物，甲建筑物在小华家东偏南30°方向\n250m处，乙建筑物在小华家西偏北30°方向150m处，丙建筑物在小华家南偏\n东30°方向200m处。请你在平面图上标出这三座建筑物所在的位置。\n（2）这三座建筑物中有一座是书店，如果把小华家、书店和学校在图上连接起\n来，正好能围成一个直角三角形，那么（\n）建筑物是书店。"
+        ],
+        "workAreaId": "p35-work",
+        "image": "/static/worksheets/embeds/p35-img1.jpeg"
+      }
+    ],
+    "answerFieldIds": [
+      "p35-name",
+      "p35-class",
+      "p35-studentNo",
+      "p35-work"
+    ]
+  },
+  "36": {
+    "id": 36,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 36 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p36-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p36-class",
+            "label": "班级"
+          },
+          {
+            "id": "p36-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p36-c1",
+            "left": "7/10 × 5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p36-c2",
+            "left": "7/9 × 8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p36-c3",
+            "left": "5/14 × 98",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p36-c4",
+            "left": "1/4 时＝（ ）分 3/8 × 12﹦ 39 × 15/26",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p36-c5",
+            "left": "15 × 8/9",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p36-c6",
+            "left": "3/50 dm3＝（ ）cm3 4/25 kg＝（ ）g 7/100 km2＝（ ）公顷",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "选一选。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.选一选。",
+        "paragraphs": [
+          "1.你喜欢选项（\n）的计算方法，理由是:_________________________________。\n①\n2\n15 × 6＝\n2×6\n15 ＝\n12\n15 ＝\n4\n5\n②\n2\n15 × 6＝\n2×6\n15 ＝\n4\n5\n③\n2\n15 × 6＝\n2\n15 × 6＝\n4\n5",
+          "2.已知\n4\n9 ×\n1\n9 ＝\n40\n9 ，\n20\n3 ，由此可知，☆＝（\n）。\nA.9\nB.5\nC.20\nD.15",
+          "3.一个正方体的棱长是\n7\n8 dm，它的棱长总和是（\n）dm。\nA.\n7\n8\nB.\n21\n4\nC.7\nD.\n21\n2",
+          "4.①\n2\n5 +\n2\n5 +\n2\n5 +…+\n2\n5;②\nn\n5 +\nn\n5;③\nn\n5 × 2，这三个算式的结果相比，（\n）。\nA.①算式结果大\nB.②算式结果大\nC.③算式结果大\nD.结果一样大"
+        ],
+        "workAreaId": "p36-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解决问题"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.解决问题",
+        "paragraphs": [
+          "1. 实验班原创模型意识小新放学回家，从1楼走到2楼用了\n5\n16分钟。用同样的速度，小\n新从1楼走到9楼要用多少分钟？（每10层层高相同）",
+          "2.海拔每升高100m，气温平均下降\n3\n5℃。图中，A处、B处和山顶的气温大约分别\n是多少？"
+        ],
+        "workAreaId": "p36-s3"
+      }
+    ],
+    "answerFieldIds": [
+      "p36-name",
+      "p36-class",
+      "p36-studentNo",
+      "p36-c1",
+      "p36-c2",
+      "p36-c3",
+      "p36-c4",
+      "p36-c5",
+      "p36-c6",
+      "p36-s2",
+      "p36-s3"
+    ]
+  },
+  "37": {
+    "id": 37,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 37 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p37-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p37-class",
+            "label": "班级"
+          },
+          {
+            "id": "p37-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p37-c1",
+            "left": "20 × 7/10",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c2",
+            "left": "4/5 × 5/6",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c3",
+            "left": "4/11 × 11/32",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c4",
+            "left": "9/16 × 8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c5",
+            "left": "5/9 × 3/10",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c6",
+            "left": "7/8 × 1/14",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c7",
+            "left": "7/8 × 6/14",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c8",
+            "left": "8/25 × 10",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c9",
+            "left": "9/4 × 16/3",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c10",
+            "left": "16/9 × 9/8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c11",
+            "left": "6/11 × 1/36",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c12",
+            "left": "6/19 × 1/12",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c13",
+            "left": "2/13 × 3/4",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c14",
+            "left": "4/15 × 1/8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c15",
+            "left": "12/5 × 17/24",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p37-c16",
+            "left": "3/8 × 10/9",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "用竖式计算。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.用竖式计算。",
+        "paragraphs": [
+          "45.8×7.5＝",
+          "82.8×2.7＝",
+          "5.8×4.5＝"
+        ],
+        "workAreaId": "p37-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "脱式计算。"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p37-e1",
+            "display": "3.5+18.4+6.8 2.5×3.2×1.25 45×25×2×4",
+            "parts": [
+              "3.5+18.4+6.8",
+              "2.5×3.2×1.25",
+              "45×25×2×4"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "算一算，填一填。"
+      },
+      {
+        "type": "rich-section",
+        "title": "四.算一算，填一填。",
+        "paragraphs": [],
+        "workAreaId": "p37-s4"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题"
+      },
+      {
+        "type": "rich-section",
+        "title": "五.解决问题",
+        "paragraphs": [
+          "1.一辆汽车行驶1千米耗油\n1\n10升。照这样计算，行驶400米耗油多少升？",
+          "2.[易错题]有两根木桩，埋入地下的部分都是\n3\n2米，第一根露出地面的长度是埋入\n地下部分的\n8\n9，第二根的全长是第一根的\n12\n17。第二根木桩长多少米？"
+        ],
+        "workAreaId": "p37-s5"
+      }
+    ],
+    "answerFieldIds": [
+      "p37-name",
+      "p37-class",
+      "p37-studentNo",
+      "p37-c1",
+      "p37-c2",
+      "p37-c3",
+      "p37-c4",
+      "p37-c5",
+      "p37-c6",
+      "p37-c7",
+      "p37-c8",
+      "p37-c9",
+      "p37-c10",
+      "p37-c11",
+      "p37-c12",
+      "p37-c13",
+      "p37-c14",
+      "p37-c15",
+      "p37-c16",
+      "p37-s2",
+      "p37-e1",
+      "p37-s4",
+      "p37-s5"
+    ]
+  },
+  "38": {
+    "id": 38,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 38 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p38-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p38-class",
+            "label": "班级"
+          },
+          {
+            "id": "p38-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p38-c1",
+            "left": "1.5 × 2/3",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c2",
+            "left": "13/20 × 1.5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c3",
+            "left": "1.2 × 5/7",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c4",
+            "left": "0.14 × 6/7",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c5",
+            "left": "4/11 × 2.5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c6",
+            "left": "5/6 × 1.8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c7",
+            "left": "0.63 × 2/9",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c8",
+            "left": "7/2 × 2.6",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c9",
+            "left": "1/6 × 1.8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c10",
+            "left": "1.6 × 3/4",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c11",
+            "left": "5.6 × 2/7",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c12",
+            "left": "2/3 × 0.6﹦ 1/4 × 0.8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c13",
+            "left": "7.5 × 3/5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c14",
+            "left": "3/7 × 2.8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p38-c15",
+            "left": "13/56 × 5.6",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "在〇里填上“＞”“＜”或“＝”。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.在〇里填上“＞”“＜”或“＝”。",
+        "paragraphs": [
+          "0.6 ×",
+          "2",
+          "3〇0.6",
+          "5",
+          "7 × 1.1〇",
+          "5",
+          "7",
+          "7.8 ×",
+          "3",
+          "4〇7.8",
+          "4.8 ×",
+          "3",
+          "3〇4.8",
+          "5",
+          "8 × 0〇",
+          "5",
+          "8",
+          "11.2 ×",
+          "5",
+          "4〇11.2"
+        ],
+        "workAreaId": "p38-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "计算下面各题，能简算的要简算。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.计算下面各题，能简算的要简算。",
+        "paragraphs": [
+          "7\n9 +\n4\n5 +\n2\n9 +\n1\n5\n9\n7 −（\n9\n10 +\n2\n7）\n1\n3 +\n1\n6 × 9.6"
+        ],
+        "workAreaId": "p38-s3"
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "下面各题计算的对吗？先判断，再把错误的改正过来。"
+      },
+      {
+        "type": "rich-section",
+        "title": "四.下面各题计算的对吗？先判断，再把错误的改正过来。",
+        "paragraphs": [
+          "1.4 ×\n3\n4 ＝1.4 ×\n3\n4 ＝",
+          "2.1\n2 （\n）",
+          "2.4 ×\n4\n3 ＝2.4 ×\n4\n3 ＝",
+          "0.6\n3 ＝\n6\n30 ＝\n1",
+          "5（\n）\n改正:\n改正:"
+        ],
+        "workAreaId": "p38-s4"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "解决问题"
+      },
+      {
+        "type": "rich-section",
+        "title": "五.解决问题",
+        "paragraphs": [
+          "1.[易错题]0.8km 的男女混合四人接力比赛正在激烈进行中。龙一鸣跑第一棒，他\n跑了\n1\n4 km，依依跑第二棒，她跑了全程的\n1\n4，两人一共跑了多少千米？",
+          "2.[思维题]小明有13.2元零用钱，如要他拿出\n1\n12给弟弟，那么两人钱数相同，弟弟\n原来有零用钱多少元？"
+        ],
+        "workAreaId": "p38-s5"
+      }
+    ],
+    "answerFieldIds": [
+      "p38-name",
+      "p38-class",
+      "p38-studentNo",
+      "p38-c1",
+      "p38-c2",
+      "p38-c3",
+      "p38-c4",
+      "p38-c5",
+      "p38-c6",
+      "p38-c7",
+      "p38-c8",
+      "p38-c9",
+      "p38-c10",
+      "p38-c11",
+      "p38-c12",
+      "p38-c13",
+      "p38-c14",
+      "p38-c15",
+      "p38-s2",
+      "p38-s3",
+      "p38-s4",
+      "p38-s5"
+    ]
+  },
+  "39": {
+    "id": 39,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 39 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p39-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p39-class",
+            "label": "班级"
+          },
+          {
+            "id": "p39-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p39-c1",
+            "left": "1/6 × 1.8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p39-c2",
+            "left": "1.6 × 3/4",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p39-c3",
+            "left": "5.6 × 2/7",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p39-c4",
+            "left": "2/3 × 0.6﹦ 1/4 × 0.8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p39-c5",
+            "left": "7.5 × 3/5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p39-c6",
+            "left": "3/7 × 2.8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p39-c7",
+            "left": "13/56 × 5.6",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p39-e1",
+            "display": "（ 5/12 - 5/18 ）×24 99/100 × 101 3/26 ×（ 1",
+            "parts": [
+              "（",
+              "5/12",
+              "-",
+              "5/18",
+              "）×24",
+              "99/100",
+              "×",
+              "101",
+              "3/26",
+              "×（",
+              "1"
+            ]
+          },
+          {
+            "id": "p39-e2",
+            "display": "4 + 5/6 ） 5/7 × 3/11 × 7 7/8 × 13 - 7",
+            "parts": [
+              "4",
+              "+",
+              "5/6",
+              "）",
+              "5/7",
+              "×",
+              "3/11",
+              "×",
+              "7",
+              "7/8",
+              "×",
+              "13",
+              "-",
+              "7"
+            ]
+          },
+          {
+            "id": "p39-e3",
+            "display": "8 （ 1/3 + 1/2 - 1/6 ）×24",
+            "parts": [
+              "8",
+              "（",
+              "1/3",
+              "+",
+              "1/2",
+              "-",
+              "1/6",
+              "）×24"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "填一填。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.填一填。",
+        "paragraphs": [
+          "（1）计算\n5\n7 −\n3\n4 ×\n1\n3时，先算（\n）法，再算（\n）法。\n（2）计算（\n3\n4 −\n5\n7）×\n1\n3时，先算（\n）法，再算（\n）法。\n（3）24×（\n3\n8 +\n5\n12）＝24×+× _____＝_____\n（4）38 ×\n19\n37 ＝_____×_____+_____×_____ ＝_____"
+        ],
+        "workAreaId": "p39-s3"
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "四.解决问题。",
+        "paragraphs": [
+          "1.一筐橘子，连筐共重\n49\n4 kg。卖了一半橘子后，连筐共重\n29\n4 kg。筐和原来橘子的质\n量分别是多少千克？",
+          "2.甲、乙两车同时从相距360km的两地相对开出，一段时间后，甲车行驶了全程\n的\n3\n4，乙车行驶了全程的\n5\n9，这时两车相距多少千米？"
+        ],
+        "workAreaId": "p39-s4"
+      }
+    ],
+    "answerFieldIds": [
+      "p39-name",
+      "p39-class",
+      "p39-studentNo",
+      "p39-c1",
+      "p39-c2",
+      "p39-c3",
+      "p39-c4",
+      "p39-c5",
+      "p39-c6",
+      "p39-c7",
+      "p39-e1",
+      "p39-e2",
+      "p39-e3",
+      "p39-s3",
+      "p39-s4"
+    ]
+  },
+  "40": {
+    "id": 40,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 40 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p40-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p40-class",
+            "label": "班级"
+          },
+          {
+            "id": "p40-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "填一填。"
+      },
+      {
+        "type": "rich-section",
+        "title": "一.填一填。",
+        "paragraphs": [
+          "（2）乐乐看一本56页的书，第一天看了总页数的\n1\n7，第二天看的是第一天看的\n7\n8，第三天全部看完，乐乐第三天看了（\n）页。\n（3）某款AI学习机原价为1728元，促销活动期间可按原价的\n11\n12购买，如果顾客\n再花80元注册会员，那么可按活动价的\n7\n8购买。王叔叔注册了会员并购买了这\n款AI学习机，他一共花了（\n）元。\n（4）六（2）班有48人，一次体育测试中，成绩优秀的人数占全班人数的\n5\n8，不\n及格的人数是成绩优秀学生人数的\n2\n15。这次体育测试及格及以上的共有\n（\n）人。"
+        ],
+        "workAreaId": "p40-s1"
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.解决问题。",
+        "paragraphs": [
+          "1.2025年12月18日，海南自由贸易港正式启动全岛封关，成为全球面积最大的自\n由贸易港，其中陆地面积约为3.4万平方千米，迪拜的面积大约是海南岛陆地面积\n的\n2\n17，香港的面积大约是迪拜面积的\n1\n4。香港的面积大约是多少万平方千米？",
+          "2. 长江的长度约是6300千米，黄河的长度约是长江的\n13\n15。中国最长的内流河--塔里木\n河的长度约是黄河的\n5\n13。塔里木河约长多少千米？",
+          "3.其中男生人数占总人数的\n9\n16。全班有32人参加了学校运动会，六（1）班参加学\n校运动会的男生最多有多少人？最少有多少人？"
+        ],
+        "workAreaId": "p40-s2"
+      }
+    ],
+    "answerFieldIds": [
+      "p40-name",
+      "p40-class",
+      "p40-studentNo",
+      "p40-s1",
+      "p40-s2"
+    ]
+  },
+  "41": {
+    "id": 41,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 41 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p41-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p41-class",
+            "label": "班级"
+          },
+          {
+            "id": "p41-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p41-c1",
+            "left": "12.9 × 2/3",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p41-c2",
+            "left": "0.21 × 8/35",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p41-c3",
+            "left": "5/132 × 1.2﹦ 0.26 × 11/78",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p41-c4",
+            "left": "7.4 × 11/37",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p41-c5",
+            "left": "0.25 × 16/9",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p41-c6",
+            "left": "25/81 × 0.54",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p41-c7",
+            "left": "9.6 × 3/80",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "看图列式计算。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.看图列式计算。",
+        "paragraphs": [
+          "（1）\n（2）"
+        ],
+        "workAreaId": "p41-s2",
+        "image": "/static/worksheets/embeds/p41-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.解决问题。",
+        "paragraphs": [
+          "1.刚出生的婴儿平均每天睡18小时，到3个月大时，睡眠时间会减少\n1\n9，3个月大的\n婴儿平均每天睡多少小时？",
+          "2.某电脑商店上半年计划销售电脑4500台，实际第一季度完成计划的\n4\n5，第二季度\n完成计划的\n1\n3。上半年实际比计划多销售多少台电脑？",
+          "3.芜湖城市轻轨交通开通运营，给人们出行带来了方便。原来从万春到鸠兹广场\n乘坐公交车需要\n5\n6小时，现在乘坐轻轨2号线从万春湖路站到鸠兹广场站比原来用\n时缩短了\n2\n5，现在乘坐轻轨从万春湖路站到鸠兹广场站需要多少分钟？"
+        ],
+        "workAreaId": "p41-s3"
+      }
+    ],
+    "answerFieldIds": [
+      "p41-name",
+      "p41-class",
+      "p41-studentNo",
+      "p41-c1",
+      "p41-c2",
+      "p41-c3",
+      "p41-c4",
+      "p41-c5",
+      "p41-c6",
+      "p41-c7",
+      "p41-s2",
+      "p41-s3"
+    ]
+  },
+  "42": {
+    "id": 42,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 42 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p42-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p42-class",
+            "label": "班级"
+          },
+          {
+            "id": "p42-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p42-c1",
+            "left": "1/9 × 18/25",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c2",
+            "left": "4/25 × 5/8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c3",
+            "left": "3/32 × 24/25",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c4",
+            "left": "11/18 × 72/77",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c5",
+            "left": "25/42 × 14/45",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c6",
+            "left": "17/36 × 12/17",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c7",
+            "left": "5/8 × 16/15",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c8",
+            "left": "11/12 × 84/99",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c9",
+            "left": "5/6 × 1.5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c10",
+            "left": "3/8 × 1.8",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c11",
+            "left": "3/256 × 32/33",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p42-c12",
+            "left": "49/100 × 25/42",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "用运算律进行简便计算。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.用运算律进行简便计算。",
+        "paragraphs": [
+          "9\n8 ×\n4\n3 −\n4\n3 ×\n1\n4",
+          "10.1 ×\n4\n5 −0.8 ×\n1\n10\n7×（\n1\n7 ×\n1\n8）×8"
+        ],
+        "workAreaId": "p42-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "看图列式计算。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.看图列式计算。",
+        "paragraphs": [
+          "（1）\n（2）"
+        ],
+        "workAreaId": "p42-s3",
+        "image": "/static/worksheets/embeds/p42-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "四.解决问题。",
+        "paragraphs": [
+          "1.一头狮子的寿命是60年，一头大象的寿命是狮子的\n7\n5，海龟的寿命是大象的\n7\n4。海\n龟的寿命是多少年？",
+          "2.A、B两袋米的质量一共是50kg，如果各用掉它们的\n1\n5，A袋米还剩24kg，那么B\n袋米还剩多少千克？",
+          "3.[逆向思维]老妇卖鸡蛋，有趣又大方，见人卖一半，还送半盒蛋，见了4个人，卖光\n箱中蛋，请问箱中蛋几盒？"
+        ],
+        "workAreaId": "p42-s4"
+      }
+    ],
+    "answerFieldIds": [
+      "p42-name",
+      "p42-class",
+      "p42-studentNo",
+      "p42-c1",
+      "p42-c2",
+      "p42-c3",
+      "p42-c4",
+      "p42-c5",
+      "p42-c6",
+      "p42-c7",
+      "p42-c8",
+      "p42-c9",
+      "p42-c10",
+      "p42-c11",
+      "p42-c12",
+      "p42-s2",
+      "p42-s3",
+      "p42-s4"
+    ]
+  },
+  "43": {
+    "id": 43,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 43 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p43-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p43-class",
+            "label": "班级"
+          },
+          {
+            "id": "p43-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p43-c1",
+            "left": "1/6 × 54",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p43-c2",
+            "left": "2.1 × 4/7",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p43-c3",
+            "left": "3/8 × 8/27",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p43-c4",
+            "left": "2/3 × 3/4 × 4",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p43-c5",
+            "left": "4/25 × 5/16",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p43-c6",
+            "left": "16 × 5/48",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p43-c7",
+            "left": "1/4 × 0.28",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p43-c8",
+            "left": "9/10 × 4/5 ÷ 9/10 × 4/5",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "脱式计算。",
+        "hint": "（能简算的要简算）"
+      },
+      {
+        "type": "expression-row",
+        "items": [
+          {
+            "id": "p43-e1",
+            "display": "27 × 3/4 + 3/4 × 73 （ 5/9 - 1/6 ）×54 1/2 × 5/8 + 3/8 × 1/2",
+            "parts": [
+              "27",
+              "×",
+              "3/4",
+              "+",
+              "3/4",
+              "×",
+              "73",
+              "（",
+              "5/9",
+              "-",
+              "1/6",
+              "）×54",
+              "1/2",
+              "×",
+              "5/8",
+              "+",
+              "3/8",
+              "×",
+              "1/2"
+            ]
+          },
+          {
+            "id": "p43-e2",
+            "display": "4/5 × 5/12 × 3/16",
+            "parts": [
+              "4/5",
+              "×",
+              "5/12",
+              "×",
+              "3/16"
+            ]
+          },
+          {
+            "id": "p43-e3",
+            "display": "1/3 + 1/6 × 6/5 45 × 1/8 × 2/15",
+            "parts": [
+              "1/3",
+              "+",
+              "1/6",
+              "×",
+              "6/5",
+              "45",
+              "×",
+              "1/8",
+              "×",
+              "2/15"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "看图列式计算。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.看图列式计算。",
+        "paragraphs": [
+          "1.",
+          "2."
+        ],
+        "workAreaId": "p43-s3",
+        "image": "/static/worksheets/embeds/p43-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "四.解决问题。",
+        "paragraphs": [
+          "1.一个食堂买来青菜20千克，买来的黄瓜是青菜的\n3\n5，黄瓜质量的\n3\n4是韭菜的质量，\n食堂买来韭菜多少千克？",
+          "2.两地相距408千米，甲、乙两车同时从两地相对开出，6小时后，甲车行了全程\n的\n2\n3，乙车行了全程的\n3\n4，这时两车相距多少千米？"
+        ],
+        "workAreaId": "p43-s4"
+      }
+    ],
+    "answerFieldIds": [
+      "p43-name",
+      "p43-class",
+      "p43-studentNo",
+      "p43-c1",
+      "p43-c2",
+      "p43-c3",
+      "p43-c4",
+      "p43-c5",
+      "p43-c6",
+      "p43-c7",
+      "p43-c8",
+      "p43-e1",
+      "p43-e2",
+      "p43-e3",
+      "p43-s3",
+      "p43-s4"
+    ]
+  },
+  "44": {
+    "id": 44,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 44 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p44-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p44-class",
+            "label": "班级"
+          },
+          {
+            "id": "p44-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p44-c1",
+            "left": "5/6 × 1/5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p44-c2",
+            "left": "1.8 × 4/9",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p44-c3",
+            "left": "18/13 × 1/6",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p44-c4",
+            "left": "6/7 × 42",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p44-c5",
+            "left": "4/3 × 1/2",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p44-c6",
+            "left": "7÷3",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p44-c7",
+            "left": "2.5 × 2/5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p44-c8",
+            "left": "7 × 1/3",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "填一填。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.填一填。",
+        "paragraphs": [
+          "（1）\n4\n5 ×\n5\n4 ＝（\n），\n4\n5和（\n）互为倒数;12和\n1\n（\n）互为倒数。\n（2）\n3\n7的倒数是（\n），\n2\n3的倒数是（\n）。\n（3）\n2\n9 ×（\n）＝10×（\n）＝0.6×（\n）＝1\n（4）最小的合数的倒数是（\n），（\n）的倒数是最小的质数。"
+        ],
+        "workAreaId": "p44-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "将互为倒数的两个数用线连起来。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.将互为倒数的两个数用线连起来。",
+        "paragraphs": [],
+        "workAreaId": "p44-s3"
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "易错题下面三个平行四边形的面积都是1m"
+      },
+      {
+        "type": "rich-section",
+        "title": "四.易错题下面三个平行四边形的面积都是1m",
+        "paragraphs": [
+          "2，请你比较a、b、c的大",
+          "小。"
+        ],
+        "workAreaId": "p44-s4"
+      },
+      {
+        "type": "section-title",
+        "number": "五.",
+        "label": "列式计算。"
+      },
+      {
+        "type": "rich-section",
+        "title": "五.列式计算。",
+        "paragraphs": [
+          "1.\n1\n6的倒数的\n2\n3是多少？",
+          "2.\n1\n3与\n3\n5的和乘\n1\n15的倒数，积是多少？",
+          "3.3和它的倒数的差乘\n5\n12，积是多少？"
+        ],
+        "workAreaId": "p44-s5"
+      }
+    ],
+    "answerFieldIds": [
+      "p44-name",
+      "p44-class",
+      "p44-studentNo",
+      "p44-c1",
+      "p44-c2",
+      "p44-c3",
+      "p44-c4",
+      "p44-c5",
+      "p44-c6",
+      "p44-c7",
+      "p44-c8",
+      "p44-s2",
+      "p44-s3",
+      "p44-s4",
+      "p44-s5"
+    ]
+  },
+  "45": {
+    "id": 45,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 45 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p45-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p45-class",
+            "label": "班级"
+          },
+          {
+            "id": "p45-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p45-c1",
+            "left": "12/13 ÷ 12",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c2",
+            "left": "60/61 ÷ 60",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c3",
+            "left": "6/11 ÷ 6",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c4",
+            "left": "9/2 ÷ 9",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c5",
+            "left": "1/3 ÷ 3",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c6",
+            "left": "15/16 ÷ 5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c7",
+            "left": "12/11 ÷ 4",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c8",
+            "left": "39/16 ÷ 13",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c9",
+            "left": "33/35 ÷ 22",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c10",
+            "left": "2/21 ÷ 14",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c11",
+            "left": "12/13 ÷ 4",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p45-c12",
+            "left": "8/15 ÷ 9",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "在〇里填上“＞”“＜”或“＝”。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.在〇里填上“＞”“＜”或“＝”。",
+        "paragraphs": [
+          "4",
+          "5 ÷ 5〇",
+          "1",
+          "5",
+          "7",
+          "8 ÷ 7〇",
+          "7",
+          "8",
+          "1",
+          "a ÷ 4〇",
+          "1",
+          "4 ÷ a",
+          "16",
+          "7 ÷ 4〇",
+          "3",
+          "7",
+          "5",
+          "4 ÷ 2〇",
+          "5",
+          "4",
+          "若a ×",
+          "1",
+          "3 ＝b ÷ 4，则a〇b。"
+        ],
+        "workAreaId": "p45-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.解决问题。",
+        "paragraphs": [
+          "1.六（1）班师生开展“共读一本书”活动。\n（1）淘淘6天看了这本书的\n1\n3，壮壮9天看了这本书的\n1\n2。他俩谁看得快些？\n（2）万老师7天看了这本书的\n14\n25，他平均每天看这本书的几分之几？照这样计算，\n万老师14天能看完这本书吗？",
+          "2.小马虎在计算一个数除以5时，错把除以5看成了乘5，计算结果是\n3\n4。这道算式\n正确的结果应该是多少？",
+          "3.【提高题】小马虎在计算一道除法算式题时，把除以5按照乘5去计算了，结果\n得\n5\n6。你知道正确的答案是多少吗？"
+        ],
+        "workAreaId": "p45-s3"
+      }
+    ],
+    "answerFieldIds": [
+      "p45-name",
+      "p45-class",
+      "p45-studentNo",
+      "p45-c1",
+      "p45-c2",
+      "p45-c3",
+      "p45-c4",
+      "p45-c5",
+      "p45-c6",
+      "p45-c7",
+      "p45-c8",
+      "p45-c9",
+      "p45-c10",
+      "p45-c11",
+      "p45-c12",
+      "p45-s2",
+      "p45-s3"
+    ]
+  },
+  "46": {
+    "id": 46,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 46 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p46-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p46-class",
+            "label": "班级"
+          },
+          {
+            "id": "p46-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p46-c1",
+            "left": "4 ÷ 2/7",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c2",
+            "left": "5 ÷ 3/10",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c3",
+            "left": "2 ÷ 2/3",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c4",
+            "left": "5/8 ÷ 8/5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c5",
+            "left": "21 ÷ 14/15",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c6",
+            "left": "60 ÷ 12/13",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c7",
+            "left": "3/8 ÷ 1/9",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c8",
+            "left": "3/5 ÷ 9/10",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c9",
+            "left": "15/22 ÷ 2/11",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c10",
+            "left": "8/7 ÷ 4/5",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c11",
+            "left": "14/17 ÷ 35/51",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p46-c12",
+            "left": "18/19 ÷ 9/19",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "在〇里填上“＞”“＜”或“＝”。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.在〇里填上“＞”“＜”或“＝”。",
+        "paragraphs": [
+          "36 ÷",
+          "9",
+          "10〇36",
+          "8",
+          "9 ÷",
+          "3",
+          "2〇",
+          "8",
+          "9",
+          "4",
+          "13 ÷",
+          "2",
+          "3〇",
+          "4",
+          "13",
+          "3",
+          "5 ÷",
+          "5",
+          "3〇1",
+          "8",
+          "9〇",
+          "8",
+          "9 ÷",
+          "6",
+          "19",
+          "15",
+          "11 ÷",
+          "100",
+          "99 〇",
+          "15",
+          "11",
+          "5",
+          "8 ÷",
+          "3",
+          "4〇",
+          "5",
+          "8 ×",
+          "3",
+          "4",
+          "7",
+          "12 ÷",
+          "1",
+          "3〇",
+          "7",
+          "12 ÷",
+          "5",
+          "6",
+          "2",
+          "3 ÷ 1〇",
+          "2",
+          "3"
+        ],
+        "workAreaId": "p46-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "计算下面各题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.计算下面各题。",
+        "paragraphs": [
+          "9\n10 ÷\n3\n7 ÷\n1\n5\n5 ÷\n5\n6 −\n5\n6 ÷ 5\n1\n5 +\n4\n5 ×\n3\n4 ÷ 2"
+        ],
+        "workAreaId": "p46-s3"
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "生活中的数学。"
+      },
+      {
+        "type": "rich-section",
+        "title": "四.生活中的数学。",
+        "paragraphs": [
+          "1.李老师为“分数除法”数学课准备了一个教学PPT，以每",
+          "2",
+          "15分钟一页的速度播",
+          "放。半分钟可以播放多少页PPT？1小时呢？",
+          "2.一辆汽车行驶",
+          "14",
+          "15千米用汽油",
+          "7",
+          "25升。平均行驶1千米用汽油多少升？平均用1升汽油",
+          "可行驶多少千米？"
+        ],
+        "workAreaId": "p46-s4"
+      }
+    ],
+    "answerFieldIds": [
+      "p46-name",
+      "p46-class",
+      "p46-studentNo",
+      "p46-c1",
+      "p46-c2",
+      "p46-c3",
+      "p46-c4",
+      "p46-c5",
+      "p46-c6",
+      "p46-c7",
+      "p46-c8",
+      "p46-c9",
+      "p46-c10",
+      "p46-c11",
+      "p46-c12",
+      "p46-s2",
+      "p46-s3",
+      "p46-s4"
+    ]
+  },
+  "47": {
+    "id": 47,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 47 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p47-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p47-class",
+            "label": "班级"
+          },
+          {
+            "id": "p47-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p47-c1",
+            "left": "0.5 × 4/9",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p47-c2",
+            "left": "6/7 ÷ 9/14",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p47-c3",
+            "left": "16/5 ÷ 1/15",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p47-c4",
+            "left": "17/18 ÷ 34/3",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p47-c5",
+            "left": "7/6 ÷ 35/18",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p47-c6",
+            "left": "2/11 ÷ 11/2",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p47-c7",
+            "left": "2/11 × 11/2",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p47-c8",
+            "left": "2/3 ÷ 22/9",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "计算下面各题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.计算下面各题。",
+        "paragraphs": [
+          "3\n5 ×\n5\n24 ÷\n1\n2\n5\n7 ×\n4\n5 ÷\n5\n7 ×\n4\n7\n36\n5 ÷ 3 ÷ 2\n19\n12 ÷\n4\n15 ÷\n38\n3\n3\n4 ÷（\n11\n6 +\n2\n3）×\n3\n10\n（\n7\n16 −\n1\n4）÷（\n8\n9 +\n1\n3）"
+        ],
+        "workAreaId": "p47-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.解决问题。",
+        "paragraphs": [
+          "1.长大约是鞋长的\n8\n9，约是身高的\n1\n7。某案发现场提取到一枚鞋印，经分析，鞋印对\n应的鞋长是27cm，你能推测出这个犯罪嫌疑人的身高是多少厘米吗？",
+          "2.[思维题]一只蜗牛从\n5\n2 m深的井底往上爬，白天爬\n1\n2 m，晚上下滑\n1\n3 m，它从某日早\n晨往上爬，第几天爬到井口？",
+          "3. [逆向思维]完成一批零件，第一天完成的比总数的\n2\n5少2个，第二天完成的比剩下部\n分的\n2\n5多1个，还剩下20个没有完成，这批零件一共有多少个？"
+        ],
+        "workAreaId": "p47-s3"
+      }
+    ],
+    "answerFieldIds": [
+      "p47-name",
+      "p47-class",
+      "p47-studentNo",
+      "p47-c1",
+      "p47-c2",
+      "p47-c3",
+      "p47-c4",
+      "p47-c5",
+      "p47-c6",
+      "p47-c7",
+      "p47-c8",
+      "p47-s2",
+      "p47-s3"
+    ]
+  },
+  "48": {
+    "id": 48,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 48 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p48-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p48-class",
+            "label": "班级"
+          },
+          {
+            "id": "p48-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "填一填。"
+      },
+      {
+        "type": "rich-section",
+        "title": "一.填一填。",
+        "paragraphs": [
+          "（1）生产一批玩具，甲车间3天完成这批玩具的\n1\n4，乙车间9天完成这批玩具的\n1\n2，\n两个车间合作，（\n）天能完成。\n（2）一项工程，甲队单独做30天完成，乙队的工作效率是甲队的\n3\n5，两队合作10\n天后，若余下的由甲队单独完成，则还需要（\n）天。\n（3）一块木料，单独做碗，正好做8只;单独做筷子，正好做12双。若一只碗和一\n双筷子为一套，则这块木料最多可做（\n）套。"
+        ],
+        "workAreaId": "p48-s1"
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "解决问题"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.解决问题",
+        "paragraphs": [
+          "1.《九章算术》中有一道数学题，大致意思是:甲从长安出发，需5天到达齐国;乙\n从齐国出发，需7天到达长安。现乙先从齐国出发2天，甲才从长安出发。甲出发\n多久后两人相遇？",
+          "2.[思维题]要修一堵围墙，若甲、乙合修，则需要15天完成;若先由甲单独修5天，\n接着乙单独修3天，则共完成全部工作量的\n7\n30。甲单独修这堵围墙一共需用多少\n天？",
+          "3. 推理意识水果店分别以120元的价格售出一箱苹果和一箱橘子，结果苹果赚了\n1\n5，\n橘子亏了\n1\n5。营业员认为不赚也不亏，店长却认为亏了。你同意谁的观点？为什\n么？（通过计算说明理由）"
+        ],
+        "workAreaId": "p48-s2"
+      }
+    ],
+    "answerFieldIds": [
+      "p48-name",
+      "p48-class",
+      "p48-studentNo",
+      "p48-s1",
+      "p48-s2"
+    ]
+  },
+  "49": {
+    "id": 49,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 49 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p49-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p49-class",
+            "label": "班级"
+          },
+          {
+            "id": "p49-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "填空。"
+      },
+      {
+        "type": "rich-section",
+        "title": "一.填空。",
+        "paragraphs": [
+          "（1）一套图书现价165元，比原价降低了\n2\n5。这套图书降价（\n）元。\n（2）40t是（\n）t的\n2\n5，3km的\n7\n10与7km的（\n）长度相等。\n（3）若a与b互为倒数，则\na\n5 ×\nb\n3 ＝（\n）;\na\n2 ÷ 3\nb × 3.6＝（\n）。\n（4）a、b、c均不为0，其中a ×\n3\n5 ＝b ×\n5\n5 ＝c ÷\n6\n5，则a、b、c中最大的是（\n），\n最小的是（\n）。\n（5）已知a、b互为倒数，则ab −a ×\n1\na +\na\n2 ×\nb\n5 ＝（\n）。"
+        ],
+        "workAreaId": "p49-s1"
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "计算下面各题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.计算下面各题。",
+        "paragraphs": [
+          "10×（\n1\n10 +\n1\n5）÷5\n2 −\n6\n13 ÷\n9\n26 −\n2\n3\n7 ÷\n7\n9 −\n7\n9 ÷ 7"
+        ],
+        "workAreaId": "p49-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "看图列式并解答。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.看图列式并解答。",
+        "paragraphs": [],
+        "workAreaId": "p49-s3",
+        "image": "/static/worksheets/embeds/p49-img1.jpeg"
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "四.解决问题。",
+        "paragraphs": [
+          "1.一项工程，甲单独完成需要40天，乙单独完成需要60天。现在两人合作，中间\n甲因故休息了若干天，一共经过27天才完成全部工程。甲休息了几天？",
+          "2.某运输队运一批大米。第一天运走的比总数的\n1\n5多60 袋，第二天运走的比总数的\n1\n4少60 袋，还剩下220 袋没有运走。这批大米共有多少袋？"
+        ],
+        "workAreaId": "p49-s4"
+      }
+    ],
+    "answerFieldIds": [
+      "p49-name",
+      "p49-class",
+      "p49-studentNo",
+      "p49-s1",
+      "p49-s2",
+      "p49-s3",
+      "p49-s4"
+    ]
+  },
+  "50": {
+    "id": 50,
+    "title": "五升六暑假作业（预习版）",
+    "subtitle": "姓名 / 班级 / 学号",
+    "edition": "2026 五升六© 人教版",
+    "pageLabel": "第 50 页 共 50 页",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "五升六暑假作业（预习版）",
+        "highlight": "暑假作业"
+      },
+      {
+        "type": "meta",
+        "fields": [
+          {
+            "id": "p50-name",
+            "label": "姓名"
+          },
+          {
+            "id": "p50-class",
+            "label": "班级"
+          },
+          {
+            "id": "p50-studentNo",
+            "label": "学号"
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "一.",
+        "label": "直接写出得数。"
+      },
+      {
+        "type": "calc-grid",
+        "items": [
+          {
+            "id": "p50-c1",
+            "left": "4/7 ÷ 12",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p50-c2",
+            "left": "1/3 ÷ 1/12",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p50-c3",
+            "left": "5/11 ÷ 100/99",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p50-c4",
+            "left": "1 ÷ 4 × 1/4",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p50-c5",
+            "left": "0.25 ÷ 1/4",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p50-c6",
+            "left": "8/9 ÷ 3/7",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p50-c7",
+            "left": "5/8 ÷ 5/6",
+            "operator": "",
+            "right": ""
+          },
+          {
+            "id": "p50-c8",
+            "left": "10 ÷ 5/6 × 5/6",
+            "operator": "",
+            "right": ""
+          }
+        ]
+      },
+      {
+        "type": "section-title",
+        "number": "二.",
+        "label": "计算下面各题，能用简便算法的就用简便算法。"
+      },
+      {
+        "type": "rich-section",
+        "title": "二.计算下面各题，能用简便算法的就用简便算法。",
+        "paragraphs": [
+          "1\n3 ÷\n6\n5 ×\n9\n10\n2\n5 ÷\n2\n3 ×\n3\n2 ÷\n2\n5\n5\n14 ÷ [（\n2\n3 +\n1\n2）×\n3\n28]"
+        ],
+        "workAreaId": "p50-s2"
+      },
+      {
+        "type": "section-title",
+        "number": "三.",
+        "label": "填空题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "三.填空题。",
+        "paragraphs": [
+          "（1）\n4\n5 +（\n）＝\n4\n5 ×（\n）＝\n4\n5 ÷（\n）＝（\n）−\n4\n5 ＝1\n（2）0.375的倒数是（\n），（\n）是2\n1\n4的倒数。3.6km的\n9\n10是（\n）km;\n（\n）km的\n9\n10是6km。\n（3）一堆煤重20t，如果每天烧去它的\n1\n5，可以烧（\n）天;如果每天烧去\n1\n5 t，可\n以烧（\n）天。"
+        ],
+        "workAreaId": "p50-s3"
+      },
+      {
+        "type": "section-title",
+        "number": "四.",
+        "label": "解决问题。"
+      },
+      {
+        "type": "rich-section",
+        "title": "四.解决问题。",
+        "paragraphs": [
+          "1.一只蜗牛从一口枯井的底部向井口爬，它白天往上爬\n1\n2米，夜晚往下滑\n1\n3米。已知\n井深\n5\n2米，则这只蜗牛至少在第几天才能爬到井口？",
+          "2.[思维题]春城书店运进一批图书，第一天卖出总数的\n1\n4，第二天卖出450本，第三\n天卖出前两天总和的\n1\n3，还剩下200本。春城书店运进的这批图书共有多少本？"
+        ],
+        "workAreaId": "p50-s4"
+      }
+    ],
+    "answerFieldIds": [
+      "p50-name",
+      "p50-class",
+      "p50-studentNo",
+      "p50-c1",
+      "p50-c2",
+      "p50-c3",
+      "p50-c4",
+      "p50-c5",
+      "p50-c6",
+      "p50-c7",
+      "p50-c8",
+      "p50-s2",
+      "p50-s3",
+      "p50-s4"
+    ]
+  }
+}
