@@ -1,0 +1,20 @@
+{
+  "name": "打卡小达人",
+  "appid": "__UNI__SUMMER_CHECKIN",
+  "description": "暑假打卡学习应用",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "h5": {
+    "title": "打卡小达人",
+    "router": {
+      "mode": "hash"
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    }
+  }
+}
